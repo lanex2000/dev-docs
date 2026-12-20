@@ -1,0 +1,11 @@
+=== b31（QQ-03 硬化批）04:11:57 ===
+04:12:06  build ok=True
+04:12:34  LSPATCH ok 28s  size=622028801B  SHA256=1971C4CF5B6D3F38…
+04:12:34  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b31-q03.apk
+04:13:37  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+04:13:37  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+04:13:37  | ③ 信标（[build-beacon]） | 2 | PASS |
+04:13:37  | ④ 状态转储（hook-dump） | 09-28 04:13:07.320 I/QAuxv   (10795): [hook-dump] total=315 errors=0 silent=0 | PASS |
+04:13:37  | 附 截断缓存（is not zip） | 0 | PASS |
+04:13:54  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+04:13:54  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b31-q03-20260928-041234.md
