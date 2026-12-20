@@ -1,0 +1,17 @@
+--------- beginning of main
+09-26 16:45:24.705 18617 18617 D QAuxv   : Lsp101HookEntry.handleLoadHostPackage: dataDir=/data/user/0/com.tencent.mobileqq, modulePath=/data/user/0/com.tencent.mobileqq/cache/lspatch/io.github.qauxv/3906781623.apk
+09-26 16:45:24.707 18617 18617 D QAuxv   : StartupAgent.start, build uuid d32f162c-5bc1-4824-92b5-f4e0b4f1412c
+09-26 16:45:24.707 18617 18617 W QAuxv   : Module path is writable: /data/user/0/com.tencent.mobileqq/cache/lspatch/io.github.qauxv/3906781623.apk
+09-26 16:45:24.707 18617 18617 W QAuxv   : This may cause issues on Android 15+, please check your Xposed framework
+09-26 16:45:25.693 18637 18637 D QAuxv   : Lsp101HookEntry.handleLoadHostPackage: dataDir=/data/user/0/com.tencent.mobileqq, modulePath=/data/user/0/com.tencent.mobileqq/cache/lspatch/io.github.qauxv/3906781623.apk
+09-26 16:45:25.697 18637 18637 D QAuxv   : StartupAgent.start, build uuid d32f162c-5bc1-4824-92b5-f4e0b4f1412c
+09-26 16:45:25.697 18637 18637 W QAuxv   : Module path is writable: /data/user/0/com.tencent.mobileqq/cache/lspatch/io.github.qauxv/3906781623.apk
+09-26 16:45:25.697 18637 18637 W QAuxv   : This may cause issues on Android 15+, please check your Xposed framework
+09-26 16:45:26.941 18617 18698 D QAuxv   : close resource: DexKit
+09-26 16:45:27.935 18637 18998 D QAuxv   : initNativeCore: native hook function is not null, use it directly
+09-26 16:45:28.410 18637 18998 D QAuxv   : open resource: DexKit
+09-26 16:45:29.185 18637 18998 I QAuxv   : [MSN] path1 hook installed
+09-26 16:45:29.186 18637 18998 I QAuxv   : [MSN] path2 hook installed
+09-26 16:45:29.187 18637 18998 I QAuxv   : [MSN] api hook installed
+09-26 16:45:29.188 18637 18998 I QAuxv   : [MSN] test receiver skip: not main process
+09-26 16:45:29.322 18637 18998 D QAuxv   : close resource: DexKit
