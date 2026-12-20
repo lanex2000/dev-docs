@@ -1,0 +1,2 @@
+{"ts":"2026-11-03T12:12+08:00","line":"ALL","act":"整理","artifact":"90-归档/","bytes":0,"sha16":"","judge":"9 个日期夹层并成 5 个线夹(QQ/B站/横向/脚本/旧库文档);删合并前备份 6 份、doc-tools 38 件;188 处链接复查,除旧库历史指针外无新断链","git":"pending","note":"层级扁平化+过时件清理;00-旧库按只读边界未动"}
+{"ts":"2026-11-03T12:12+08:00","line":"ALL","act":"收口","artifact":"90-归档/","bytes":0,"sha16":"","git":"0e01dac","judge":"commit 已落 0e01dac","note":"上一行 git=pending 补记"}
