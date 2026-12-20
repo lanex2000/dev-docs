@@ -1,0 +1,20 @@
+=== b34（小程序同族 so）06:39:01 ===
+06:39:01     libwx-asr-vad.so                                      260,152 B
+06:39:01     libwxaopenruntimejni.so                               854,400 B
+06:39:01     libwxaudio.so                                       1,529,704 B
+06:39:01     合计 = 2,644,256 B (2.5 MiB)
+06:39:01    删除模式：lib/arm64-v8a/libwx-asr-vad.so,lib/arm64-v8a/libwxaopenruntimejni.so,lib/arm64-v8a/libwxaudio.so
+06:39:10  删除完成：3 条  原始 2,644,256 B (2.5 MiB)  压缩 889,403 B (0.8 MiB)
+06:39:10  包体：543,288,603 → 542,392,863 B（差 895,740 B ≈ 0.9 MiB）
+06:39:10  自检：flag 命中=1 ｜ 残留匹配=0 ｜ 条目数=39382
+06:39:10  产物：E:\Dev\Cache\_qq_tight_noWxa2.apk  (542,399,539 B, SHA256=5DA57B0E9DFF4E8C…)
+06:39:10  耗时 8s
+06:39:35  LSPATCH ok 25s  size=570734253B  SHA256=64272C20929BD42E…
+06:39:35  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b34-noWxa2.apk
+06:40:40  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+06:40:40  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+06:40:40  | ③ 信标（[build-beacon]） | 2 | PASS |
+06:40:40  | ④ 状态转储（hook-dump） | 09-28 06:40:12.928 I/QAuxv   (22868): [hook-dump] total=315 errors=0 silent=0 | PASS |
+06:40:40  | 附 截断缓存（is not zip） | 0 | PASS |
+06:40:56  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+06:40:56  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b34-noWxa2-20260928-063935.md
