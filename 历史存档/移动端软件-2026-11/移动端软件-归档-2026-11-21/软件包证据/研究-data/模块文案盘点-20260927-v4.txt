@@ -1,0 +1,182 @@
+# 模块文案盘点  2026-09-27 21:07  root=E:\Dev\Cache\QAuxiliary-build\app\src\main\java
+# 功能项总数=321
+#   OK: 214
+#   真缺描述: 65
+#   走summary槽: 25
+#   无UI展示面: 10
+#   过短(6): 3
+#   存疑: 1
+#   过短(4): 1
+#   过短(7): 1
+#   过短(9): 1
+
+## 非 OK 明细（file | status | len | name | desc）
+cc\ioctl\hook\msg\Ipv6LinkSpanMitigation.java	存疑	43	优化消息中的 IPv6 链接	修复点击消息中 IPv6 链接时 URLUtil.guessUrl 无法正确处理的问题
+me\hd\hook\HandleClickPrivateBotRecMsgSend.kt	过短(4)	4	拦截点击私聊机器人推荐消息直接发送	防误触?
+com\alphi\qhmk\module\DisableX5.java	过短(6)	6	禁用浏览器X5内核	致敬QHMK
+com\alphi\qhmk\module\HiddenVipIconForSe.java	过短(6)	6	隐藏侧滑面板的VIP图标	致敬QHMK
+com\alphi\qhmk\module\HookSwiftMenuQWeb.java	过短(6)	6	移除内置浏览器菜单栏的“QQ浏览器”	致敬QHMK
+com\alphi\qhmk\module\HookQWallet.java	过短(7)	7	隐藏QQ钱包超值精选	致敬 QHMK
+cc\ioctl\hook\SettingEntryHook.java	过短(9)	9		查找设置入口相关类
+cc\ioctl\hook\DeletionObserver.java	无UI展示面	0		
+com\xiaoniu\dispatcher\MenuBuilderHook.kt	无UI展示面	0		
+cc\ioctl\hook\notification\MessageInterception.kt	无UI展示面	0		
+cc\ioctl\hook\misc\ShadowInitDependencyStub.kt	无UI展示面	0		
+io\github\qauxv\router\dispacher\ItemBuilderFactoryHook.kt	无UI展示面	0		
+cc\ioctl\hook\misc\CleanUpMitigation.java	无UI展示面	0		
+io\github\qauxv\router\dispacher\StartActivityHook.kt	无UI展示面	0		
+me\ketal\dispacher\BaseBubbleBuilderHook.kt	无UI展示面	0		
+io\github\qauxv\router\dispacher\InputButtonHookDispatcher.java	无UI展示面	0		
+cc\hicore\message\chat\SessionHooker.java	无UI展示面	0		
+me\ketal\hook\LeftSwipeReplyHook.kt	真缺描述	0	修改消息左滑动作	
+cc\ioctl\hook\ui\title\RemoveQbossAD.java	真缺描述	0	移除消息列表顶栏横幅广告	
+xyz\nextalone\hook\SimplifyPlusPanel.kt	真缺描述	0		
+xyz\nextalone\hook\SimplifyEmoPanel.kt	真缺描述	0		
+cc\microblock\hook\FavEmoticonSortBy.kt	真缺描述	0	收藏表情包排序	
+cc\microblock\hook\ForceEnableMultiForward.kt	真缺描述	0	转发时强制开启多选用户/群组	
+cn\lliiooll\hook\AntiNickBlock.kt	真缺描述	0		
+cn\lliiooll\hook\AntiRobotMessage.kt	真缺描述	0		
+xyz\nextalone\hook\SimplifyContactTabs.kt	真缺描述	0		
+xyz\nextalone\hook\SimplifyChatLongItem.kt	真缺描述	0		
+xyz\nextalone\hook\RemoveShortCutBar.kt	真缺描述	0	隐藏文本框上方快捷方式	
+xyz\nextalone\hook\DisabledRedNick.kt	真缺描述	0	隐藏会员红名	
+xyz\nextalone\hook\ChatInputHint.kt	真缺描述	0	输入框增加提示	
+io\github\duzhaokun123\hook\GalBgBlurHook.kt	真缺描述	0	聊天界面查看图片背景模糊	
+me\ketal\hook\ManageComponent.kt	真缺描述	0	管理QQ组件	
+io\github\duzhaokun123\hook\MessageCopyHook.kt	真缺描述	0		
+xyz\nextalone\hook\AutoSendOriginalPhoto.kt	真缺描述	0	聊天自动发送原图	
+io\github\duzhaokun123\hook\SendTTSHook.kt	真缺描述	0		
+io\github\nakixii\hook\ForceShowProfileSettings.kt	真缺描述	0	强制显示资料卡内所有设置	
+io\github\qauxv\fragment\ThemeColorStyleDialog.kt	真缺描述	0		
+xyz\nextalone\hook\AutoReceiveOriginalPhoto.kt	真缺描述	0	聊天自动接收原图	
+io\github\qauxv\fragment\ThemeModeStyleDialog.kt	真缺描述	0		
+cc\ioctl\hook\ui\title\RemoveDailySign.kt	真缺描述	0	移除侧滑栏左上角打卡	
+top\linl\hook\TurnOffFriendInteractionLogoView.java	真缺描述	0	关闭好友互动标识	
+top\linl\hook\OffRelationshipIdentification.java	真缺描述	0	精简陌生人资料卡你们的关系标识	
+me\singleneuron\hook\SystemEmoji.kt	真缺描述	0	强制使用系统Emoji	
+me\singleneuron\hook\decorator\DisableQzoneSlideCamera.kt	真缺描述	0	屏蔽空间滑动相机	
+me\ketal\hook\RemoveQRLoginAuth.kt	真缺描述	0	去除相册扫码登录检验	
+me\ketal\hook\HideAssistantRemoveTips.kt	真缺描述	0	移除移出群助手提醒	
+me\ketal\hook\HideFriendCardSendGift.kt	真缺描述	0	屏蔽好友资料页送礼物按钮	
+io\github\duzhaokun123\hook\MessageTTSHook.kt	真缺描述	0		
+cc\ioctl\hook\ui\title\RemoveCameraButton.kt	真缺描述	0	屏蔽消息界面标题栏相机/小世界图标	
+xyz\nextalone\hook\TrimMessage.kt	真缺描述	0	移除消息前后的空格	
+cc\ioctl\hook\ui\profile\DisableAvatarDecoration.java	真缺描述	0	屏蔽头像挂件	
+cc\ioctl\hook\chat\GalleryBgHook.java	真缺描述	0	聊天界面查看图片使用透明背景	
+cc\ioctl\hook\chat\DisablePokeEffect.java	真缺描述	0	屏蔽戳一戳动画	
+cc\ioctl\hook\chat\DisableEnterEffect.java	真缺描述	0	屏蔽所有进场特效	
+cc\ioctl\hook\ui\profile\RemoveDiyCard.kt	真缺描述	0	屏蔽 DIY 名片	
+cc\ioctl\hook\chat\DisableDropSticker.java	真缺描述	0	屏蔽掉落小表情	
+cc\ioctl\hook\chat\DefaultBubbleHook.java	真缺描述	0	强制使用默认消息气泡	
+cc\ioctl\hook\chat\CustomMsgTimeFormat.java	真缺描述	0	自定义聊天页面时间格式	
+cc\ioctl\hook\guild\HideGuildNewFeedHighLightText.kt	真缺描述	0	隐藏有新帖红字	
+cc\ioctl\hook\misc\DisableHotPatch.kt	真缺描述	0		
+cc\ioctl\hook\misc\DisableScreenshotHelper.java	真缺描述	0	屏蔽截屏分享	
+cc\ioctl\hook\misc\JumpController.java	真缺描述	0	跳转控制	
+cc\ioctl\hook\msg\AioChatPieClipPasteHook.java	真缺描述	0	支持聊天窗口粘贴图片	
+cc\ioctl\hook\chat\BlockFluxThief.java	真缺描述	0	拦截异常体积图片加载	
+cc\ioctl\hook\msg\FlashPicHook.java	真缺描述	0	以图片方式打开闪照	
+cc\ioctl\hook\msg\CopyCardMsg.kt	真缺描述	0	复制卡片消息	
+cc\ioctl\hook\troop\RemovePlayTogether.kt	真缺描述	0	屏蔽群聊界面一起嗨	
+cc\ioctl\hook\ui\misc\ChangeDpi.kt	真缺描述	0	修改 DPI	
+cc\hicore\hook\ShowHideEmo.java	真缺描述	0	显示隐藏表情	
+cc\ioctl\hook\ui\chat\ShowPicGagHook.java	真缺描述	0	禁止秀图自动展示	
+cc\hicore\hook\UnlockLeftSlipLimit.java	真缺描述	0	允许各种消息左滑回复	
+cc\ioctl\hook\ui\chat\MutePokePacket.java	真缺描述	0	屏蔽戳一戳	
+cc\ioctl\hook\msg\RevokeMsgHook.java	真缺描述	0	防撤回	
+cc\ioctl\hook\troop\RemoveGroupApp.kt	真缺描述	0	移除右划群应用	
+cc\ioctl\hook\experimental\FileRecvRedirect.kt	真缺描述	0		
+cc\hicore\hook\UnlockTroopNameLimit.kt	真缺描述	0	允许群名带表情	
+cc\ioctl\fragment\DatabaseListFragment.kt	真缺描述	0		
+cc\ioctl\hook\profile\OpenProfileCard.java	真缺描述	0		
+cc\ioctl\hook\profile\OneTapTwentyLikes.java	真缺描述	0	一键20赞	
+cc\ioctl\hook\profile\InterceptZipBomb.java	真缺描述	0	拦截资料卡异常体积压缩包	
+cc\ioctl\hook\notification\AntiMessage.kt	真缺描述	0		
+cc\ioctl\hook\troop\HideListenTogetherPanel.kt	真缺描述	0	隐藏一起听歌	
+cc\ioctl\hook\experimental\FakeBatteryHook.java	走summary槽	0		
+me\ketal\hook\SendFavoriteHook.kt	走summary槽	0		
+cc\ioctl\hook\entertainment\AddAccount.java	走summary槽	0		
+me\ketal\hook\QZoneNoAD.kt	走summary槽	0		
+cc\ioctl\fragment\FriendListExportFragment.java	走summary槽	0		
+me\hd\hook\FakeLocation.kt	走summary槽	0		
+cc\ioctl\hook\friend\FriendDeletionNotification.kt	走summary槽	0		
+cc\ioctl\hook\ui\main\ContactListSortHook.java	走summary槽	0		
+cc\ioctl\hook\ui\chat\RepeaterHook.java	走summary槽	0		
+cc\ioctl\hook\qwallet\QWalletNoAD.kt	走summary槽	0		
+cc\ioctl\hook\qwallet\FakeBalance.kt	走summary槽	0		
+cc\ioctl\hook\msg\OpenMultiFwdMsg.kt	走summary槽	0		
+io\github\nakixii\hook\SendFavoriteVoice.kt	走summary槽	0		
+io\github\qauxv\tips\newfeaturehint\NewFeatureManager.kt	走summary槽	0		
+cc\ioctl\hook\friend\CheckCommonGroup.java	走summary槽	0		
+me\hd\hook\simplify\ui\misc\RemoveFavPreviewLimit.kt	走summary槽	0		
+me\hd\hook\FakePhone.kt	走summary槽	0		
+me\hd\hook\FakePicSize.kt	走summary槽	0		
+me\hd\hook\FakeVoiceTime.kt	走summary槽	0		
+cc\ioctl\hook\friend\ShowDeletedFriendListEntry.kt	走summary槽	0		
+me\hd\hook\OpenIllegalityHistory.kt	走summary槽	0		
+cc\ioctl\hook\friend\OpenFriendChatHistory.kt	走summary槽	0		
+me\ketal\hook\FakeQQLevel.kt	走summary槽	0		
+me\hd\hook\CustomPetHomeBg.kt	走summary槽	0		
+cc\hicore\hook\RepeaterPlus.java	走summary槽	0		
+
+## OK 但描述偏短（前 60，按长度升序）
+io\github\duzhaokun123\hook\NotificationChannelManager.kt	10	通知渠道管理	管理应用内的通知渠道
+cc\microblock\hook\RemoveDotOne.kt	10	自动移除 apk 文件后的 .1	暂不支持群文件列表内
+me\hd\hook\TimMineAddPdFunc.kt	10	TIM 我的添加频道入口	仅适配 TIM_NT
+me\hd\hook\TimBarAddEssenceHook.kt	10	TIM 群标题栏添加精华消息入口	仅适配 TIM_NT
+me\singleneuron\hook\decorator\ForceSystemAlbum.kt	10	可选使用系统相册	支持8.3.6及更高
+io\github\horange321\RemoveSecurityTipsBanner.kt	10	隐藏群聊风险提醒	移除群聊顶部风险提醒
+me\singleneuron\hook\decorator\ForceSystemFile.kt	10	可选使用系统文件	支持8.3.6及更高
+io\github\ex3124\hook\BlockBusCard.java	12	禁用QQ公交卡	禁止QQ在后台干扰NFC
+me\singleneuron\hook\decorator\SimpleReceiptMessage.kt	12	回执消息文本化	可能导致聊天界面滑动掉帧
+me\singleneuron\hook\decorator\SimpleCheckIn.kt	12	签到文本化	可能导致聊天界面滑动掉帧
+me\singleneuron\hook\decorator\MiniAppToStruckMsg.kt	12	小程序分享转链接（接收）	可能导致聊天界面滑动掉帧
+cc\ioctl\hook\ui\chat\ReplyNoAtHook.kt	12	禁止回复自动@	去除回复消息时自动@特性
+me\hd\hook\simplify\ui\chat\msg\RemoveEmoReplyMenu.kt	12	移除消息表态	移除消息菜单中的表情回应
+me\singleneuron\hook\decorator\CardMsgToText.kt	12	卡片消息文本化	可能导致聊天界面滑动掉帧
+me\ketal\hook\ChatItemShowQQUin.kt	12	消息显示 ID 和时间	可能导致聊天界面滑动掉帧
+io\github\nakixii\hook\ForceUnfoldMessages.kt	12	显示被折叠的消息	使得那些被隐藏的色图可见
+cc\ioctl\hook\troop\DisableColorNickName.kt	12	屏蔽群聊炫彩昵称	可能导致聊天页面滑动卡顿
+me\ketal\hook\ShowMsgAt.kt	12	消息显示At对象	可能导致聊天界面滑动掉帧
+xyz\nextalone\hook\HideTroopLevel.kt	12	隐藏群聊群成员头衔	可能导致聊天界面滑动掉帧
+cc\ioctl\hook\ui\main\HideMiniAppPullEntry.kt	13	隐藏下拉小程序	生成屏蔽下拉小程序解决方案
+cc\ioctl\hook\sideswipe\SimplifyQQSettingMe.kt	13		可能需要重启 QQ 后生效
+cc\ioctl\hook\msg\PttForwardHook.java	13	语音转发及保存	长按语音消息可以转发或保存
+io\github\duzhaokun123\hook\PhotoShareHook.kt	13	聊天照片分享增强	替换外部打开为打开分享复制
+me\ketal\hook\SortAtPanel.kt	13	修改@界面排序	排序由群主管理员至正常人员
+me\hd\hook\simplify\ui\chat\msg\HideEmoReplyLayout.kt	13	隐藏表情表态	隐藏消息底部的表情回应布局
+com\xiaoniu\hook\DisableAddTroopToRecentUser.kt	13	禁止群助手中的群有新帖时显示在主页	给[有新帖]强提醒再砍一刀
+cc\ioctl\hook\chat\DefaultFont.java	13	强制使用默认字体	禁用特殊字体, 以及大字体
+cc\ioctl\hook\chat\GagInfoDisclosure.kt	14	显示设置禁言的管理	总是显示哪个管理员设置了禁言
+cc\ioctl\hook\notification\MuteQZoneThumbsUp.java	14	被赞说说不提醒	不影响评论,转发或击掌的通知
+me\hd\hook\simplify\ui\chat\msg\DisableAiAvatar.kt	14	禁用QQ秀功能	禁用聊天界面的超级QQ秀头像
+me\hd\hook\simplify\chat\goup\other\RemoveRedPackSkin.kt	14	移除红包封皮	移除群聊红包列表中的红包封皮
+com\xiaoniu\hook\CtrlEnterToSend.kt	14	Ctrl+Enter发送消息	与通用-回车键发送消息不冲突
+io\github\moonleeeaf\hook\FxxkGroupChangeNotificationTipsForTIM.kt	14	移除群聊灰字“打开消息推送设置”	仅适用于 TIM 3.5.1
+me\hd\hook\HandleClickGroupBotMsgBtnSend.kt	14	拦截点击群机器人消息按钮直接发送	防止窥屏时不小心点到而被发现
+me\hd\hook\auxiliary\chat\CustomEmotionPanelColumns.kt	14	自定义表情面板列数	自定义收藏与热图面板显示列数
+me\teble\hook\CancelPicCompress.kt	14	分享图片不压缩	通过QQ分享图片时以原图发送
+me\hd\hook\HideTroopToDo.kt	15	隐藏群待办	对群聊上方的群待办进行简单隐藏
+io\github\relimus\hook\HideQZoneAD.kt	15	隐藏QQ空间广告	隐藏QQ空间和好友动态里的广告
+cc\ioctl\hook\misc\BrowserRestrictMitigation.java	15	禁用内置浏览器网页拦截	允许在内置浏览器访问非官方页面
+com\xiaoniu\hook\TimProfileSelectable.kt	15	TIM账号资料文字可选中	解决资料卡无法复制QQ号的问题
+me\singleneuron\hook\decorator\FxxkQQBrowser.kt	15	去你大爷的QQ浏览器	致敬 “去你大爷的内置浏览器”
+me\hd\hook\simplify\main\ui\misc\RemoveCommentAd.kt	15	移除评论广告	移除短视频评论列表中的二楼广告
+me\hd\hook\auxiliary\experimental\DisableFekitToAppDialog.kt	15	屏蔽社交功能限制提醒	屏蔽每次打开QQ弹出提醒对话框
+io\github\duzhaokun123\hook\DialogQQBlurHook.kt	16	AlertDialog 使用 QQ toast 同款模糊背景	和官方一样会因为亮色背景看不清字
+io\github\fusumayuki\hook\HideQQValue.kt	16	隐藏QQ能量值	隐藏侧滑栏与资料卡上的QQ能量值
+top\suzhelan\hook\item\SortAtList.kt	16	@列表重新排序	将@列表中群主和管理员排在最前面
+me\hd\hook\simplify\chat\goup\title\HideTroopSquare.kt	16	隐藏群广场	隐藏群聊聊天页右上角展示的群广场
+com\xiaoniu\hook\DisableReactionLimit.kt	16	移除表情回应限制	发送频率限制和部分表情被过滤限制
+com\xiaoniu\hook\TroopGroupHook.kt	16	群聊分组	在首页加号菜单中添加群聊分组功能
+io\github\nakixii\hook\ForceShowTroopView.kt	16	显示已退群用户的信息	用于直接查看已退群用户的发言记录
+wang\allenyou\hook\DisableUtfControlCharacterInNicknameHook.kt	16	过滤聊天中的 UTF-8 特殊字符	将聊天中出现的特殊字符替换为空格
+cc\hicore\hook\stickerPanel\Hooker\StickerPanelEntryHooker.java	16	表情面板	长按表情按钮打开，仅支持QQNT
+cc\ioctl\hook\chat\RoundAvatarHook.java	16	简洁模式圆头像	仅支持 QQ 8.8.11 以下
+me\hd\hook\simplify\ui\misc\CustomReportStep.kt	16	篡改上传运动步数	篡改上传到`QQ运动`的今日步数
+cc\hicore\hook\UploadTransparentAvatar.java	17	允许上传透明头像和表情	若上传不成功可尝试开启非会员贴表情
+me\hd\hook\ChatGroupTab.kt	17	聊天分组标签	添加分组顶部标签栏，顶部栏无法固定
+cc\ioctl\hook\profile\OpenProfileCardMenu.kt	17	打开资料卡	在首页加号菜单中添加打开资料卡功能
+me\hd\hook\HideMsgListGuild.kt	17	隐藏消息列表的QQ频道	对消息列表中的QQ频道进行简单隐藏
+io\github\moonleeeaf\hook\FxxkPasteHereForTIM.kt	17	移除聊天输入框“点击粘贴”	仅在 TIM 3.5.1 测试通过
+cc\hicore\hook\DisablePopOutEmoticon.java	17	禁止弹射表情	去除好友界面长按小表情发送弹射表情
