@@ -1,0 +1,44 @@
+| 插件 | 件 | 行数 | 职责 | 依赖兄弟 |
+| --- | --- | --- | --- | --- |
+| maid-agent-team-dsh | anchored-store.js | 32 | P6 锚清单的落盘(按 pane 分文件 anchors-<pane>.json | - |
+| maid-agent-team-dsh | assemble.js | 614 | assemble.js —— TUI 档装配与 maid_probe/effort/report | ./../core-skills-dsh/lib/index.js,/chain.js,/define-tool.js,/effort.js,/hatch-gate.js,/ledger-core.js,/modules/dispatch.js,/modules/relay.js,/notice.js,/relay-source.js,/text-blocks.js,/tool-spec.js,/tool-strip.js,/transcript.js |
+| maid-agent-team-dsh | call-gate.js | 298 | tools/execute 钩子本体(叫格死闸/零提问摘 ask/禁 | /modules/anchors.js,/modules/gitx.js |
+| maid-agent-team-dsh | chain.js | 124 | pane 序→链规(chainRuleOf)、支援格起点、paneId→ | /ledger-core.js,/relay-source.js,/text-blocks.js |
+| maid-agent-team-dsh | define-tool.js | 39 | define-tool.js —— 宿主工具工厂 `defineTool` 的三 | - |
+| maid-agent-team-dsh | effort.js | 95 | effort.js —— 屏读与「思考强度」偏好(pane →  | /transcript.js |
+| maid-agent-team-dsh | hatch-gate.js | 45 | hatch-gate.js —— 叫女仆·硬性死闸(2026-10-27 自  | - |
+| maid-agent-team-dsh | index.js | 376 | maid-agent-team-dsh —— 组件化入口（调用记录带 | /anchored-store.js,/assemble.js,/hatch-gate.js,/log.js,/modules/anchors.js,/modules/audit.js,/modules/budget.js,/modules/deskassist.js,/modules/dispatch.js,/modules/division.js,/modules/gate.js,/modules/gitx.js,/modules/host.js,/modules/peer.js,/modules/plan.js,/modules/procedure.js,/modules/relay.js,/paths.js,/session-wire.js,/text-blocks.js,/toolface.js |
+| maid-agent-team-dsh | ledger-core.js | 212 | 台账行格式化/解析、待办筛选、互告成对审� | - |
+| maid-agent-team-dsh | log.js | 63 | 载入与运行日志(组件化 v0.3.0)。 | - |
+| maid-agent-team-dsh | notice.js | 193 | lane-msg 载荷/argv 构造、三档开关(laneMsg/fallback/ | /modules/dispatch.js,/transcript.js |
+| maid-agent-team-dsh | paths.js | 21 | 本插件的路径口径(插件根、运行数据根、工� | - |
+| maid-agent-team-dsh | relay-source.js | 43 | relay-source.js —— 投递者位置(2026-10-02 副本新� | - |
+| maid-agent-team-dsh | session-wire.js | 21 | 叫格死闸、零提问(agent 平面摘 ask_user_question)� | /call-gate.js |
+| maid-agent-team-dsh | text-blocks.js | 72 | 产出两段常驻注入文本——HINT(指路段，尾部� | - |
+| maid-agent-team-dsh | tool-spec.js | 28 | toolSpec(name, description, parameters, props, render, execu | - |
+| maid-agent-team-dsh | tool-strip.js | 133 | 两把纯函数——stripAskTool 摘 ask_user_question（� | - |
+| maid-agent-team-dsh | toolface-collab.js | 188 | 协作类工具注册(同僚信箱三件 + 批次制五件)� | /modules/peer.js,/modules/plan.js,/tool-spec.js |
+| maid-agent-team-dsh | toolface.js | 190 | maid_git/maid_target/maid_board/maid_assign/同僚信箱三� | /modules/deskassist.js,/modules/gitx.js,/modules/host.js,/tool-spec.js,/toolface-collab.js |
+| maid-agent-team-dsh | transcript.js | 154 | 递归收 session.v4.jsonl.zstd、标题→uuid、pane→会 | - |
+| sister-mode-dsh | index.js | 552 | sister-mode-dsh — 姐妹人设插件(服务端)。 | ./../_shared/core/dsh-paths.mjs,./../_shared/core/obs-writer.mjs,/naming.js,/persona.js |
+| sister-mode-dsh | naming.js | 168 | 按窗格序定职分/抽名号/配色层。**不是纯函� | ./../_shared/core/dsh-paths.mjs |
+| sister-mode-dsh | persona.js | 109 | persona.js — **女仆注入文本**(文本真源＝`docs/s | ./../maid-agent-team-dsh/lib/text-blocks.js |
+| dsh-guards | index.js | 123 | dsh-guards —— 拦截链(合成件：fuck-long-timeouts + | - |
+| dsh-inbox | inbox-auth.js | 44 | dsh-inbox 的鉴权面(token 解析与定长比较)。 | - |
+| dsh-inbox | inbox-store.js | 65 | dsh-inbox 的落盘面(数据根与两份 jsonl：sends/repl | - |
+| dsh-inbox | index.js | 287 | dsh-inbox —— 外部入站口(MCP over HTTP) | /inbox-auth.js,/inbox-store.js |
+| dsh-stream | index.js | 49 | dsh-stream —— 一个条目、一份开关、一套日志 | /components/dedupe.js,/components/text-clean.js |
+| dsh-obs | index.js | 40 | dsh-obs —— 合成观测件：**单入口挂多组件**(� | /components/compaction-tune.js,/components/obs-log.js |
+| dsh-everything | index.js | 367 | dsh-everything —— 本机文件检索工具(Everything � | - |
+| core-skills-dsh | index.js | 340 | ①把 <dir>/<技能>/SKILL.md 注册进宿主技能表(DSH  | - |
+| maid-flow-dsh | index.js | 80 | maid-flow-dsh 的插件入口与工具面——把 open／re | /store.mjs |
+| maid-flow-dsh | cli.mjs | 81 | maid-flow 命令行——open / review / card / status / cur | /scopes.mjs,/store.mjs |
+| maid-flow-dsh | commitmsg.mjs | 23 | git commit-msg 钩子——强制 ①首行 type(scope): 摘 | - |
+| maid-flow-dsh | index.test.mjs | 33 | maid-flow 插件入口自测——桩 ctx 跑 apply，数注 | - |
+| maid-flow-dsh | precommit.mjs | 52 | git pre-commit 钩子的实现——拦「改了声明作用 | /scopes.mjs,/store.mjs |
+| maid-flow-dsh | scopes.mjs | 48 | 写作用域的归一与重叠判定(纯函数，无 IO)。G | - |
+| maid-flow-dsh | scopes.test.mjs | 21 | 写作用域归一与重叠判定的回归用例(大小写/� | /scopes.mjs |
+| maid-flow-dsh | store.mjs | 97 | 任务流记录(本机版 Issue＋Review 状态)。一条任 | - |
+| maid-flow-dsh | store.test.mjs | 30 | 任务流状态机的回归用例(空判据/空作用域/退 | - |
+| liang-mode-dsh | client.js | 228 | 'use strict'; | - |
+| liang-mode-dsh | index.js | 269 | 'use strict'; | - |
