@@ -1,0 +1,20 @@
+=== b36（NoChatSummary）07:26:12 ===
+07:26:19  build ok=False
+07:26:19     e: file:///E:/Dev/Cache/QAuxiliary-build/app/src/main/java/xyz/nextalone/hook/NoChatSummary.kt:26:29 Unresolved reference 'hookBeforeIfEnabled'.
+07:26:19     e: file:///E:/Dev/Cache/QAuxiliary-build/app/src/main/java/xyz/nextalone/hook/NoChatSummary.kt:66:13 Unresolved reference 'hookBeforeIfEnabled'.
+07:26:19     e: file:///E:/Dev/Cache/QAuxiliary-build/app/src/main/java/xyz/nextalone/hook/NoChatSummary.kt:66:39 Cannot infer type for value parameter 'p'. Specif
+07:26:19     e: file:///E:/Dev/Cache/QAuxiliary-build/app/src/main/java/xyz/nextalone/hook/NoChatSummary.kt:66:46 Unresolved reference 'result'.
+07:26:19     e: file:///E:/Dev/Cache/QAuxiliary-build/app/src/main/java/xyz/nextalone/hook/NoChatSummary.kt:73:13 Unresolved reference 'hookBeforeIfEnabled'.
+07:27:31  build ok=True
+07:27:54  LSPATCH ok 23s  size=570734253B  SHA256=22CD025C954C29D4…
+07:27:54  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b36-nosum.apk
+07:29:14  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+07:29:14  | ② 模块加载（日志 Loaded module **或** UI 入口） | 日志=0／UI=未查/无 | FAIL |
+07:29:14  | ③ 信标（[build-beacon]） | 0 | FAIL |
+07:29:14  | ④ 状态转储（hook-dump） | 未出现 | FAIL |
+07:29:14  | 附 截断缓存（is not zip） | 0 | PASS |
+07:29:28  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+07:29:28  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b36-nosum-20260928-072755.md
+07:29:28     （没抓到 NoChatSummary 行）
+07:29:54    通用页文本：全部|未读|临时会话|好友|群聊|频道|暂无新消息|白城|: |哦|管理员白开启了始终禁言|这是一只白猫酱|: |[动画表情]
+07:29:54    含'群聊消息总结提醒' = 不在（已隐藏/未刷新）
