@@ -1,0 +1,470 @@
+{
+ "skip": [
+  "女仆Agent团\\90-归档\\结构方案-v1-20260930\\工作区结构方案-待批-20260929.md"
+ ],
+ "recs": [
+  {
+   "file": "板-任务-三扇.md",
+   "hits": 1,
+   "changed": 0,
+   "per": [
+    {
+     "line": 41,
+     "action": "SKIP-已注"
+    }
+   ],
+   "before": "3dd027ee0886fc11",
+   "after": "3dd027ee0886fc11",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "README-协作区.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 37,
+     "action": "改注"
+    }
+   ],
+   "before": "519dae9ab00b0457",
+   "after": "286a97aad8ab40bf",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "章-工作流.md",
+   "hits": 2,
+   "changed": 2,
+   "per": [
+    {
+     "line": 89,
+     "action": "改注"
+    },
+    {
+     "line": 139,
+     "action": "改注"
+    }
+   ],
+   "before": "b588f0e96cd707c2",
+   "after": "a413a5507f976fd2",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\裁定-A-总账-定稿四项与复检清理-20260930.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 37,
+     "action": "改注"
+    }
+   ],
+   "before": "a891e57f2c915528",
+   "after": "1c958f751e95fffd",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\拆堆-Anna-upstream-archive-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 97,
+     "action": "改注"
+    }
+   ],
+   "before": "67c2490a8310fabc",
+   "after": "c77e6fb963f77047",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\拆解-C-清理-四类边界与抽核-20260930.md",
+   "hits": 2,
+   "changed": 2,
+   "per": [
+    {
+     "line": 27,
+     "action": "改注"
+    },
+    {
+     "line": 28,
+     "action": "改注"
+    }
+   ],
+   "before": "9ed6104de7df6ba8",
+   "after": "abcb9746dae4b1cd",
+   "basis": "锚行前文（L77）",
+   "stale": true
+  },
+  {
+   "file": "女仆Agent团\\定调-A-结构方案v2七条-20260929.md",
+   "hits": 2,
+   "changed": 2,
+   "per": [
+    {
+     "line": 10,
+     "action": "改注"
+    },
+    {
+     "line": 20,
+     "action": "改注"
+    }
+   ],
+   "before": "98e6e91b670426c6",
+   "after": "f25e1a61f7c64259",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\方案-A-Cache清理与文档交叉去重-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 31,
+     "action": "改注"
+    }
+   ],
+   "before": "160382504bba186e",
+   "after": "1fe9e54c8985c0bd",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\改法-待批-A-回件线兜住-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 46,
+     "action": "改注"
+    }
+   ],
+   "before": "0eba7298d458d7c3",
+   "after": "09ce96784ba69514",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\开工令-A-第11轮-计划与清单-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 5,
+     "action": "改注"
+    }
+   ],
+   "before": "d9b4c058e5d37705",
+   "after": "984d236239bb22ef",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\开工令-A-第12轮-计划与清单-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 5,
+     "action": "改注"
+    }
+   ],
+   "before": "a656a78989ba6072",
+   "after": "f3b74c98259a4357",
+   "basis": "锚行前文（L41）",
+   "stale": true
+  },
+  {
+   "file": "女仆Agent团\\留痕-判废-Anna-20260930.md",
+   "hits": 2,
+   "changed": 2,
+   "per": [
+    {
+     "line": 45,
+     "action": "改注"
+    },
+    {
+     "line": 51,
+     "action": "改注"
+    }
+   ],
+   "before": "8458c91b7b7e5f03",
+   "after": "2d9323b5d5dfc9ae",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\留痕-A1-bilitmp-20260930.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 150,
+     "action": "改注"
+    }
+   ],
+   "before": "e787776be3c7b5c6",
+   "after": "f68c333be47126b9",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\留痕-Elsie-Cache-E片执行-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 63,
+     "action": "改注"
+    }
+   ],
+   "before": "b28c55f19c7e5cb2",
+   "after": "dc4927a9e14973d3",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\派单-A-第13轮-重启后开工-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 40,
+     "action": "改注"
+    }
+   ],
+   "before": "da020f55b93232c0",
+   "after": "d8d6889d7ef43abc",
+   "basis": "锚行前文（L50）",
+   "stale": true
+  },
+  {
+   "file": "女仆Agent团\\派单-A-总账-全任务梳理-20260930.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 50,
+     "action": "改注"
+    }
+   ],
+   "before": "10b70453ebbc8657",
+   "after": "6f51baedb7641803",
+   "basis": "锚行前文（L63）",
+   "stale": true
+  },
+  {
+   "file": "女仆Agent团\\判废批-A-说明-20260930.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 28,
+     "action": "改注"
+    }
+   ],
+   "before": "03e7056cbd2f1851",
+   "after": "5a0ccfad6e4e8a0e",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\普查-C1-现役文档-20260930.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 138,
+     "action": "改注"
+    }
+   ],
+   "before": "248931a9ade5dcb2",
+   "after": "b9336ba51e1072c8",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\清理总方案-A-四根全量-20260930.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 11,
+     "action": "改注"
+    }
+   ],
+   "before": "92184933e8d4d8e2",
+   "after": "52c57ba09e0a10f1",
+   "basis": "锚行前文（L77）",
+   "stale": true
+  },
+  {
+   "file": "女仆Agent团\\清尾令-A-剩余可清-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 15,
+     "action": "改注"
+    }
+   ],
+   "before": "bf2bbc51820a4cbd",
+   "after": "21e64b2c705fd698",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\拆解-C-第11轮-七桩小件与派单-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 5,
+     "action": "改注"
+    }
+   ],
+   "before": "b41267e4784a8add",
+   "after": "b56a451abe760827",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\断点-C-Dev摸排-20260928.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 20,
+     "action": "改注"
+    }
+   ],
+   "before": "118687d5efd72c8b",
+   "after": "16a8a5b9d2402a45",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\复查-A-工作区全量-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 20,
+     "action": "改注"
+    }
+   ],
+   "before": "cdc5c7a5e112b464",
+   "after": "2df7418caf76ca15",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\规程-D-结构迁移-分批与留痕-20260929.md",
+   "hits": 3,
+   "changed": 3,
+   "per": [
+    {
+     "line": 53,
+     "action": "改注"
+    },
+    {
+     "line": 54,
+     "action": "改注"
+    },
+    {
+     "line": 115,
+     "action": "改路径"
+    }
+   ],
+   "before": "0811fcf7adfb8a64",
+   "after": "6b640357f5bc96b8",
+   "basis": "锚行前文（L89）",
+   "stale": true
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\核对-D-七类归位全覆盖-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 50,
+     "action": "改注"
+    }
+   ],
+   "before": "b11ef930686b0536",
+   "after": "ee1998ee9986513b",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\建议-C-升0.2.0rc2-影子冒烟与回退-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 49,
+     "action": "改注"
+    }
+   ],
+   "before": "16592a3abe93674c",
+   "after": "1bf22fc7acedd398",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\结构方案-v2-草案-C-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 47,
+     "action": "改注"
+    }
+   ],
+   "before": "70acb1ff873f9bec",
+   "after": "1aff35f68d7ed266",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\留痕-C-Cache-B1B3-归档-20260929.md",
+   "hits": 1,
+   "changed": 1,
+   "per": [
+    {
+     "line": 41,
+     "action": "改注"
+    }
+   ],
+   "before": "958f030673002480",
+   "after": "98e36838ee817acd",
+   "basis": "全文（无锚行）",
+   "stale": false
+  },
+  {
+   "file": "女仆Agent团\\评审\\20260928-批注\\整理-B-QQ侧映射与七类归位-20260929.md",
+   "hits": 2,
+   "changed": 2,
+   "per": [
+    {
+     "line": 53,
+     "action": "改注"
+    },
+    {
+     "line": 75,
+     "action": "改注"
+    }
+   ],
+   "before": "feb300fd15e1da5f",
+   "after": "adb3f3c0658b1770",
+   "basis": "全文（无锚行）",
+   "stale": false
+  }
+ ]
+}
