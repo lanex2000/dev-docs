@@ -1,0 +1,15 @@
+=== 顺序效应检验 A→B→A 03:50:31 ===
+03:51:40    [A1 #1] TotalTime=3226 ms  PSS=585.2 MiB  (perf-scene-mobileqq-cold-20260928-035031.md)
+03:52:48    [A1 #2] TotalTime=3157 ms  PSS=535 MiB  (perf-scene-mobileqq-cold-20260928-035140.md)
+03:53:56    [A1 #3] TotalTime=3104 ms  PSS=584.5 MiB  (perf-scene-mobileqq-cold-20260928-035248.md)
+03:55:05    [A1 #4] TotalTime=3101 ms  PSS=536.8 MiB  (perf-scene-mobileqq-cold-20260928-035357.md)
+03:55:23  装 B → Performing Streamed Install Success
+03:56:42    [B #1] TotalTime=5561 ms  PSS=878.1 MiB  (perf-scene-mobileqq-cold-20260928-035531.md)
+03:57:50    [B #2] TotalTime=3136 ms  PSS=578.9 MiB  (perf-scene-mobileqq-cold-20260928-035642.md)
+03:58:59    [B #3] TotalTime=3030 ms  PSS=573.9 MiB  (perf-scene-mobileqq-cold-20260928-035751.md)
+04:00:06    [B #4] TotalTime=2951 ms  PSS=557.8 MiB  (perf-scene-mobileqq-cold-20260928-035859.md)
+04:00:23  装 A2 → Performing Streamed Install Success
+04:01:42    [A2 #1] TotalTime=5338 ms  PSS=889.3 MiB  (perf-scene-mobileqq-cold-20260928-040032.md)
+04:02:51    [A2 #2] TotalTime=3234 ms  PSS=515.5 MiB  (perf-scene-mobileqq-cold-20260928-040143.md)
+04:03:59    [A2 #3] TotalTime=3130 ms  PSS=539.5 MiB  (perf-scene-mobileqq-cold-20260928-040251.md)
+04:05:07    [A2 #4] TotalTime=3128 ms  PSS=579 MiB  (perf-scene-mobileqq-cold-20260928-040359.md)
