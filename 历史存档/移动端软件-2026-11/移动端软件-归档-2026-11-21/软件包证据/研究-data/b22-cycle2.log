@@ -1,0 +1,10 @@
+=== b22 cycle2 01:44:24 ===
+01:44:49  LSPATCH ok 24s  size=674741032B  SHA256=8CFC5BF3B687BE9D…
+01:44:49  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b22-res9.apk
+01:45:57  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+01:45:57  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+01:45:57  | ③ 信标（[build-beacon]） | 3 | PASS |
+01:45:57  | ④ 状态转储（hook-dump） | 09-28 01:45:27.763 I/QAuxv   (29332): [hook-dump] total=314 errors=0 silent=0 | PASS |
+01:45:57  | 附 截断缓存（is not zip） | 0 | PASS |
+01:46:16  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+01:46:16  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b22-res9-20260928-014450.md
