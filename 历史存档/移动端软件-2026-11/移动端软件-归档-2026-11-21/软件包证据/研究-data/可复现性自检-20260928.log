@@ -1,0 +1,26 @@
+=== 可复现性自检（按交接卡四条复跑）2026-09-28 04:45:00 ===
+04:45:00  ① QQ 验收门（b31）
+04:46:21     | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+04:46:21     | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+04:46:21     | ③ 信标（[build-beacon]） | 3 | PASS |
+04:46:21     | ④ 状态转储（hook-dump） | 09-28 04:45:35.292 I/QAuxv   (16821): [hook-dump] total=315 errors=0 silent=0 | PASS |
+04:46:21     | 附 截断缓存（is not zip） | 0 | PASS |
+04:46:21     - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+04:46:21     # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-replay-b31-20260928-044501.md
+04:46:21  ② 场景卡 cold
+04:47:30     # 报告：E:\移动端软件工作区\_work\研究\data\perf-scene-mobileqq-cold-20260928-044621.md
+04:47:30  ③ B站 返回回归 sweep（tv，自动带开机指纹）
+04:48:53     # 开机指纹: pkg=tv.danmaku.bili versionName=8.10.0 apk=/data/app/~~HlDq6fPt81wecaLNF3vt2g==/tv.danmaku.bili-OYIeI3tou3zp2NTcQZxS4Q==/base.apk sha16=b5f1beeb6203298e
+04:48:53     # 小结：无效返回=10  超时=0  异常命中=42
+04:48:53     # 报告：E:\移动端软件工作区\_work\研究\data\backnav-tv-20260928-044731.md
+04:48:53  ④ 导出面尺子（QQ 在役基底）+ flag 尺子（B站 tv 在役件）
+04:48:54     activity-alias         = 0
+04:48:54     activity        A=18   B=552  C=0    D=111
+04:48:54     service         A=7    B=90   C=0    D=8
+04:48:54     provider        A=1    B=26   C=0    D=3
+04:48:54     receiver        A=0    B=50   C=0    D=0
+04:48:54     activity-alias  A=0    B=0    C=0    D=0
+04:48:56     包名      : tv.danmaku.bili   版本: 8.10.0    targetSdk: 33
+04:48:56     属性      : enableOnBackInvokedCallback = **TRUE**
+04:48:56     判读      : ✅ 已开启（QQ-08 判据第一条满足——仍需装机后返回不崩 ≥10 次）
+04:48:56  === 完 ===
