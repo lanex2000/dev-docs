@@ -1,0 +1,8 @@
+== Lcom/bilibili/lib/media/resource/PlayConfig;  (in classes11.dex)
+   <clinit>() -> V   [65544]
+   <init>() -> V   [65537]
+   describeContents() -> I   [17]
+   fromJsonObject(Lorg/json/JSONObject;) -> V   [17]
+   toJsonObject() -> Lorg/json/JSONObject;   [17]
+   writeToParcel(Landroid/os/Parcel;, I) -> V   [17]
+������=1 ����=6
