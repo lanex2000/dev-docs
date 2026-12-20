@@ -1,0 +1,2 @@
+群聊 inner=2 条数=48 json=16KB md=11KB sha=9b7053442e3a177e
+私聊 inner=3 条数=1026 json=3660KB md=499KB sha=fa8f4f8380e6d43a
