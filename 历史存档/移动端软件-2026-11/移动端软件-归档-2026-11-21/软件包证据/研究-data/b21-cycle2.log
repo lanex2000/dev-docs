@@ -1,0 +1,12 @@
+=== b21 cycle2 01:39:24 ===
+01:39:51  build ok=True
+01:40:18  LSPATCH ok 26s  size=674741032B  SHA256=B03CA7FCB652E221…
+01:40:18  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b21-qq07pbz.apk
+01:41:23  | 判据 | 实测 | 判定 |
+01:41:23  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+01:41:23  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+01:41:23  | ③ 信标（[build-beacon]） | 2 | PASS |
+01:41:23  | ④ 状态转储（hook-dump） | 09-28 01:40:52.976 I/QAuxv   (26131): [hook-dump] total=314 errors=0 silent=0 | PASS |
+01:41:23  | 附 截断缓存（is not zip） | 0 | PASS |
+01:41:40  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+01:41:40  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b21-qq07pbz-20260928-014018.md
