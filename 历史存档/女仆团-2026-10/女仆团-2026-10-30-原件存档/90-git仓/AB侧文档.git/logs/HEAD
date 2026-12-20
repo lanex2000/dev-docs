@@ -1,0 +1,55 @@
+0000000000000000000000000000000000000000 74f6d8abeb547f2f21c97f8b445e1d8f71341b1b LANE <97323232+lanex2000@users.noreply.github.com> 1793106513 +0800	commit (initial): docs(ab): AB 侧文档纳入版本管理（GitHub Plus 首个内容单元）
+74f6d8abeb547f2f21c97f8b445e1d8f71341b1b d367c7bfb1992b6740af21e9a82bcca05710cbb9 LANE <97323232+lanex2000@users.noreply.github.com> 1793108635 +0800	commit: docs: 补 CONTRIBUTING（数字必须现算，不抄旧页）
+d367c7bfb1992b6740af21e9a82bcca05710cbb9 1fd813cc7fa1f1a6aa3c30deda60ba1a84f48844 LANE <97323232+lanex2000@users.noreply.github.com> 1793108664 +0800	commit: docs: 全景页补第二批第 17/18 条 + 进程号；纳管 .githooks
+1fd813cc7fa1f1a6aa3c30deda60ba1a84f48844 6ca5de6d21512e2efff432c9d6e83b554cd54e64 lead <lead@local> 1793119483 +0800	commit: docs: 按 20261028 全量检查逐条修复（数字现算·状态回填·口径统一）
+6ca5de6d21512e2efff432c9d6e83b554cd54e64 ac3aafd3e5f64cf40bd946e47ca8e1b0306b0e8a lead <lead@local> 1793120573 +0800	commit: docs(ab-docs): 新增 06-落实核对 五份（文档声称 vs 现盘实现，189 条）
+ac3aafd3e5f64cf40bd946e47ca8e1b0306b0e8a 77a716fb9f049dfd8c0cef2522213a977cf4f545 lead <lead@local> 1793120596 +0800	commit (amend): docs(ab-docs): 新增 06-落实核对 五份（文档声称 vs 现盘实现，189 条）
+77a716fb9f049dfd8c0cef2522213a977cf4f545 a4113de74d9525503c034bf591563c916aa460ac lead <lead@local> 1793121055 +0800	commit: docs(ab-docs): 落实核对缺项补落后的口径回填（人设/缓存/件数/工具面）
+a4113de74d9525503c034bf591563c916aa460ac 032085a7fafbe2ab7dcfe52f60d4bc940160a92b lead <lead@local> 1793121067 +0800	commit (amend): docs(ab-docs): 落实核对缺项补落后的口径回填（人设/缓存/件数/工具面）
+032085a7fafbe2ab7dcfe52f60d4bc940160a92b dbc982f8d7d003e5fdba62e42f79355a1d9818b9 lead <lead@local> 1793121079 +0800	commit: docs(ab-docs): 合报追加 §九 落实执行记录
+dbc982f8d7d003e5fdba62e42f79355a1d9818b9 0b6d8af19e346aae20895d8120a1787961b15838 lead <lead@local> 1793121507 +0800	commit: docs(ab-docs): 新增两份修复记录（主动消息落历史／memory 规范改写）
+0b6d8af19e346aae20895d8120a1787961b15838 025916c677f647c7967ca4c9ccdd3d1ef63ef9a0 lead <lead@local> 1793123394 +0800	commit: docs(ab-docs): 计划件＋样式约定＋调参手册＋P0 报告＋体检表
+025916c677f647c7967ca4c9ccdd3d1ef63ef9a0 fbfcbb1a808e07a166a33deb2b7e73e053e854fe lead <lead@local> 1793124051 +0800	commit: docs(ab-docs): 三项放弃项五人对辩（5 意见＋5 修订＋决议）
+fbfcbb1a808e07a166a33deb2b7e73e053e854fe 59164ae70c0d7a6ab985ec4d73db3e74aeeb2956 lead <lead@local> 1793124330 +0800	commit: docs(ab-docs): 三份规格稿＋台账＋索引补登＋S0S1 报告
+59164ae70c0d7a6ab985ec4d73db3e74aeeb2956 81f52ada3887c61f93e98a3e8ba5e3a1cc79b3af lead <lead@local> 1793124664 +0800	commit: docs(ab-docs): 终裁双签＋编前情报告＋技术债清单＋补丁风险扫描＋台账索引更新
+81f52ada3887c61f93e98a3e8ba5e3a1cc79b3af 90cb4b3189922e39526f328a8f77734790407116 lead <lead@local> 1793124951 +0800	commit: docs(ab-docs): 当前状态板＋P2 工单＋TD-46 待办＋三份修复报告
+90cb4b3189922e39526f328a8f77734790407116 530b6d9487d8bd50432859890963dd4321175a34 lead <lead@local> 1793125142 +0800	commit: docs(ab-docs): 核实 sim 拍长（tick 源 60 倍放大成立但未触发；线上读数与三档都差）
+530b6d9487d8bd50432859890963dd4321175a34 146bd8ec13c946170ac1ab1d62b747f53987761f lead <lead@local> 1793125466 +0800	commit: docs(ab-docs): P3 维度第一批工单＋J1 抬高路径规格＋TD 批量清理报告＋状态板更新
+146bd8ec13c946170ac1ab1d62b747f53987761f 76897caee44bb7c1a563857365b59911a855a82f lead <lead@local> 1793126247 +0800	commit: docs(ab-docs): 目标与阶段件＋验收方案改全量＋P4 工单＋线上密度测量＋P2c 报告＋台账状态板
+76897caee44bb7c1a563857365b59911a855a82f da528d0381d0889f904aeed1e5ff10d6ad1c61e8 lead <lead@local> 1793126761 +0800	commit: docs(ab-docs): P5 工单＋TD 二批＋验收自检器（16 行总表）＋P2d 报告＋台账索引
+da528d0381d0889f904aeed1e5ff10d6ad1c61e8 2c83a058c285f94d8bc1c249d26468e2bf6d881e lead <lead@local> 1793127003 +0800	commit: docs(ab-docs): J1 参数表与探针＋TD 三批＋自检器增强＋台账三件同步
+2c83a058c285f94d8bc1c249d26468e2bf6d881e 919affa038f5684403a6bcdaabe52d280dc34deb lead <lead@local> 1793127616 +0800	commit: docs(ab-docs): P3a 报告（三维落码＋三条 FAIL 清除）
+919affa038f5684403a6bcdaabe52d280dc34deb 9428579bf80a152b8443636f6a6ae10fe469537d lead <lead@local> 1793128122 +0800	commit: docs(ab-docs): P3b 报告＋J1 sim 实现＋TD 四批＋验收启动单＋台账三件
+9428579bf80a152b8443636f6a6ae10fe469537d a275876879749eec24e70d9939d86a618d4c89c5 lead <lead@local> 1793128690 +0800	commit: docs(ab-docs): P4 报告＋V2 定位＋TD 五批＋V7 实现与干跑＋台账三件
+a275876879749eec24e70d9939d86a618d4c89c5 127f113948b6f07d016990ddfc1917c110a36cb4 lead <lead@local> 1793129388 +0800	commit: docs(ab-docs): 验收第一轮收件（47 条）＋打回单（31 条不合格）＋core/memory/tools 修复报告＋台账三件
+127f113948b6f07d016990ddfc1917c110a36cb4 370d6c91bf0bd789b6f3c5fff6a16726033586b4 lead <lead@local> 1793130042 +0800	commit: docs(ab-docs): 验收第二轮复验（乙 9 条 4 通过／丙 7 条 3 通过）＋打回单更正
+370d6c91bf0bd789b6f3c5fff6a16726033586b4 cd38cceea8e19afe22ec9650f1904be8fadeeb77 lead <lead@local> 1793132206 +0800	commit: docs(ledger): V7 两档上界与 cap 超调小节／tier 真 bug 台账／TD-47-49／成本分析更正
+cd38cceea8e19afe22ec9650f1904be8fadeeb77 6194d106ce8328b264a54f6892568cc37c4e9f8e lead <lead@local> 1793133227 +0800	commit: docs(ledger): check-acceptance G6 改 AST 口径＋P6 拆件与 metadata 补齐报告落档
+6194d106ce8328b264a54f6892568cc37c4e9f8e 12d7cd4d76d97c1c339b0e660668ee97447ed13d lead <lead@local> 1793133648 +0800	commit: docs(channel): 记录 NapCat 主动通道（127.0.0.1:3000）＋同步进 maid-ab-restart 技能件
+12d7cd4d76d97c1c339b0e660668ee97447ed13d df36b3e5c0b2bc2c51ed9f0db42bc1c65ebc39fb lead <lead@local> 1793134483 +0800	commit: docs(ledger): 报平安退避重试报告＋验收方案 §2.1 over_stress 33.1 豁免＋技术债 §10 N3/N4＋落实情况核对表
+df36b3e5c0b2bc2c51ed9f0db42bc1c65ebc39fb 01d4a4705972ed09ac5783e9b7648d73865ae533 lead <lead@local> 1793134756 +0800	commit: docs(ledger): 报平安触发改 run id 的追记（含崩溃循环与平台未就绪两例）
+01d4a4705972ed09ac5783e9b7648d73865ae533 77fde478c191337d6c0cc8b46f72177faa3bcbcf lead <lead@local> 1793135062 +0800	commit: docs(ledger): GAL 门槛统一 39.0/33.1＋TD N3/N4 定性「仅文档、代码零痕迹」＋25 件归档入 90-归档
+77fde478c191337d6c0cc8b46f72177faa3bcbcf b2e5330108e09a4f0f31d108ab82e5c3296359cd lead <lead@local> 1793135443 +0800	commit: docs(ledger): 目标件写入 §八 收口（两条线判据读数＋落库清单＋真机验证＋留档待办）
+b2e5330108e09a4f0f31d108ab82e5c3296359cd ae56d6fe982b1cd061cad30adf0682f43c073a2f lead <lead@local> 1793135981 +0800	commit: docs(ledger): 撤回判断重做报告（两段式＋三场景回放＋旧实现反证）
+ae56d6fe982b1cd061cad30adf0682f43c073a2f 4d63f4159c72ffe8c4693cb4fb7581611be7191a lead <lead@local> 1793136275 +0800	commit: docs(ledger): scene_shape 假 WARN 根因追记（钩子把「没试过」记成「失败」）
+4d63f4159c72ffe8c4693cb4fb7581611be7191a 190b092df1f404955cd0dfdc6c5ab432958fee04 lead <lead@local> 1793136314 +0800	commit: docs(ledger): abshared.napcat_send 共享发送器报告（假 token 抛错／真发 message_id／同源校验）
+190b092df1f404955cd0dfdc6c5ab432958fee04 3615d69d86216113293b8055019272c2079a5772 lead <lead@local> 1793136543 +0800	commit: docs(ledger): 主动消息改 NapCat 直发＋删 conversations 写入的追记（四条探针）
+3615d69d86216113293b8055019272c2079a5772 8f1df15f165761c787001d5cb39fdf2aec0a7701 lead <lead@local> 1793138287 +0800	commit: docs(ledger): P6 拆分终版报告追记（178 名／池计数／values 逐字节／消费方零改动）
+8f1df15f165761c787001d5cb39fdf2aec0a7701 5b4c9c3f68f178aeb04d0edf322c16e695ccd6c9 lead <lead@local> 1793140420 +0800	commit: docs(ledger): 收口记录（三条 P0／配置实验与回退／重启纪律违例／DSH 9-10）＋台账 §十九＋TD-50~52
+5b4c9c3f68f178aeb04d0edf322c16e695ccd6c9 1443e3744d653ad640ce5a29d246b3ee58167b70 LANE <97323232+lanex2000@users.noreply.github.com> 1793151669 +0800	commit: docs(abdocs): 文档梳理一遍——索引重排 159 件＋新增落实阶段总表＋口径对齐现盘
+1443e3744d653ad640ce5a29d246b3ee58167b70 405bc4461466b501aa1f22390f66f59601c77ec1 LANE <97323232+lanex2000@users.noreply.github.com> 1793151688 +0800	commit (amend): docs(abdocs): 文档梳理一遍——索引重排 159 件＋新增落实阶段总表＋口径对齐现盘
+405bc4461466b501aa1f22390f66f59601c77ec1 adf9d0de07bde74bc028f9ac71feca4515eb8079 LANE <97323232+lanex2000@users.noreply.github.com> 1793154311 +0800	commit: docs(abdocs): 索引加 GHP 体系接入点（外部指针，不复制正文）
+adf9d0de07bde74bc028f9ac71feca4515eb8079 49f500d25d76e36b51ee0f95d9f91e50141df9aa LANE <97323232+lanex2000@users.noreply.github.com> 1793154508 +0800	commit: chore(hooks): pre-commit 收紧——判定头扩到 .ts/.mts/.ps1/.sh、中文空格路径改引号安全、加 10MB 大件闸
+49f500d25d76e36b51ee0f95d9f91e50141df9aa 51bb66832ac3f21daf95ef8582a9f44ffcf04d9c LANE <97323232+lanex2000@users.noreply.github.com> 1793160181 +0800	commit: chore(hooks): pre-commit 第三次收紧——加「未定义名」闸（eslint no-undef／flake8 F821）
+51bb66832ac3f21daf95ef8582a9f44ffcf04d9c d13de0f26460e1b79fa474cd005a2356439e8ff2 LANE <97323232+lanex2000@users.noreply.github.com> 1793160474 +0800	commit: docs(acceptance): 补第〇节——本仓之外那道未定义名闸
+d13de0f26460e1b79fa474cd005a2356439e8ff2 249bc4f9f57c89b8004f3f08b60cc4a7ef017b7c LANE <97323232+lanex2000@users.noreply.github.com> 1793161615 +0800	commit: chore(hooks): pre-commit 修正——flake8 只查 F821、eslint 跨仓回退到共用工具
+249bc4f9f57c89b8004f3f08b60cc4a7ef017b7c 5aeadce0fa8053437e26d7f7daa2d5e9ae103dbb LANE <97323232+lanex2000@users.noreply.github.com> 1793199397 +0800	commit: docs(abdocs): 06-落实核对 归档 65 件过程件并对齐索引路径
+5aeadce0fa8053437e26d7f7daa2d5e9ae103dbb f1cf66e8501f322bb410ec0bec6677a44739a113 LANE <97323232+lanex2000@users.noreply.github.com> 1793239716 +0800	commit: docs(ab): 合订搬家后修引用——写死 Desktop/AB侧文档 的绝对路径与归档后失效的相对引用
+f1cf66e8501f322bb410ec0bec6677a44739a113 89d85c561e8e24dad18f82c583f274889b739d1c LANE <97323232+lanex2000@users.noreply.github.com> 1793240572 +0800	commit: docs(ab): 合订后重排引用——16 处裸名改相对路径、13 处标已失效、索引按现盘重写
+89d85c561e8e24dad18f82c583f274889b739d1c 6b0e514a4f58beab414a7a8ffc9eabf40de25b0d LANE <97323232+lanex2000@users.noreply.github.com> 1793240658 +0800	commit (amend): docs(ab): 合订后重排引用——16 处裸名改相对路径、13 处标已失效、索引按现盘重写
+6b0e514a4f58beab414a7a8ffc9eabf40de25b0d 91a672a7649265b491da9466a1650c554456ad2f LANE <97323232+lanex2000@users.noreply.github.com> 1793240705 +0800	commit (amend): docs(ab): 合订后重排引用——16 处裸名改相对路径、13 处标已失效、索引按现盘重写
+91a672a7649265b491da9466a1650c554456ad2f e3c72d129656efd93778dd1d93fe35cf3af285a4 LANE <97323232+lanex2000@users.noreply.github.com> 1793247828 +0800	commit: docs(ab): 全景与索引按 10-29 现盘校数——进程/健康/四件行数/WAL，并纠元文件口径
+e3c72d129656efd93778dd1d93fe35cf3af285a4 cb65f2443474f4e68cd48f66afa9ed76bc48e0cc LANE <97323232+lanex2000@users.noreply.github.com> 1793248416 +0800	commit: docs(ab): D-04 超 400 行清单入样式约定；D-09 登记 WebUI 版本判法
+cb65f2443474f4e68cd48f66afa9ed76bc48e0cc 3447cad74328a7a3574c41fd63c9bd132e862828 LANE <97323232+lanex2000@users.noreply.github.com> 1793248727 +0800	commit: chore(ab): 待裁B 交两支可跑脚本——WAL 安全快照 + 日志保留（dry-run 默认）
+3447cad74328a7a3574c41fd63c9bd132e862828 f5afb0a3e5bab8efef26a4df41ef8ed41c8287d4 LANE <97323232+lanex2000@users.noreply.github.com> 1793284116 +0800	commit: fix(docs): 绝对路径补「原件/」一级（6 件，+6/−6）
+f5afb0a3e5bab8efef26a4df41ef8ed41c8287d4 bbc82028a4fd38e7766184353c090113aa40c9bc maid <maid@local> 1793287711 +0800	commit: docs(ab): 索引补登 2 件（162）＋ 索引生成器入仓
