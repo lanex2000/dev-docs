@@ -1,0 +1,10 @@
+=== QQ gfxinfo 同协议 A/B（同动作·复位·各两轮）04:19:20 ===
+04:19:20  --- B＝改动前底包（原始，无删包/无收紧）---
+04:19:38    装 B: Performing Streamed Install Success
+04:20:21    [B 轮1] 抓取 95732 B，framestats 行≈120
+04:20:53    [B 轮2] 抓取 95843 B，framestats 行≈120
+04:20:53  --- A＝当前 b31（删包＋收紧＋模块 b31）---
+04:21:10    装 A: Performing Streamed Install Success
+04:21:53    [A 轮1] 抓取 95795 B，framestats 行≈120
+04:22:25    [A 轮2] 抓取 95809 B，framestats 行≈120
+04:22:25  === 完（文件在 qq-ab\）===
