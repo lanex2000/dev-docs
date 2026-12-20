@@ -1,0 +1,368 @@
+{"ts": "2026-10-22T04:51:53+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["用户有一台本地机器，运行Git、AstrBot后端、.NET和curl等组件。", "用户已授权助手升级certifi和Git根包，并处理系统信任库相关操作。"]}
+{"ts": "2026-10-22T04:59:43+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不过", "么处", "侧怎", "嗯不", "处理"]}
+{"ts": "2026-10-22T05:02:46+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["emsign", "insecure", "root", "tls", "么都"]}
+{"ts": "2026-10-22T05:05:41+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["电脑端已把六张中间证书加入当前用户的不受信任库", "系统级不受信任库需管理员权限才能写入"]}
+{"ts": "2026-10-22T05:07:08+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["上依", "么处", "你怎", "依然", "全红"]}
+{"ts": "2026-10-22T05:14:50+08:00", "component": "astr-memory", "event": "inject", "count": 4, "keys": ["不了", "书管", "了吧", "吧要", "新浏"]}
+{"ts": "2026-10-22T05:17:57+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["上面", "不到", "不过", "些漏", "到吧"]}
+{"ts": "2026-10-22T05:20:42+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["上的", "互联", "网上", "联网"]}
+{"ts": "2026-10-22T05:20:48+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["用户使用个人设备，不是服务器", "用户关注证书信任状态和漏洞影响"]}
+{"ts": "2026-10-22T05:21:52+08:00", "component": "astr-memory", "event": "inject", "count": 5, "keys": ["不是", "后端", "地后", "处理", "应该"]}
+{"ts": "2026-10-22T05:24:12+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["己重", "自己", "重启"]}
+{"ts": "2026-10-22T05:30:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["了比", "了问", "事了", "出事", "大了"]}
+{"ts": "2026-10-22T05:33:23+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不能", "严重", "了问", "关部", "出了"]}
+{"ts": "2026-10-22T19:43:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["么吃", "你打", "吃呢", "土豆", "打算"]}
+{"ts": "2026-10-22T19:43:35+08:00", "component": "astr-memory", "event": "extract", "added": 2, "sample": ["土豆切块煎焦后加洋葱炒软，加水炖至汤稠，盐最后放", "留两个土豆蒸熟压泥拌黄油，留作次日早餐"]}
+{"ts": "2026-10-22T19:54:03+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["么土", "些呢", "土豆", "好些", "豆好"]}
+{"ts": "2026-10-22T19:56:31+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["个土", "土豆", "就一", "的菜", "菜嘛"]}
+{"ts": "2026-10-22T23:20:08+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["习惯晚睡", "做土豆炖菜时先煎土豆块，再下洋葱炒软，加水慢炖，盐最后放"]}
+{"ts": "2026-10-23T11:15:24+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["你喜", "喜欢", "欢狸", "狸花", "猫吗"]}
+{"ts": "2026-10-23T11:25:44+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["么处", "人的", "哈气", "嗯还", "处理"]}
+{"ts": "2026-10-23T11:30:26+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["以直", "打死", "接打", "死了", "猫可"]}
+{"ts": "2026-10-23T12:14:38+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一直", "么样", "乖的", "人的", "以留"]}
+{"ts": "2026-10-23T12:14:41+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["喜欢狸花猫，觉得纹路精神", "不喜欢楼下橘猫，因其太会看人下菜"]}
+{"ts": "2026-10-23T17:01:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不见", "不说", "么又", "之前", "了嘛"]}
+{"ts": "2026-10-23T19:38:16+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["喜欢干活方便、深色简单、长度到膝盖之上的衣服", "喜欢立得住领子的衬衫"]}
+{"ts": "2026-10-23T19:55:41+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["偏好棉质、深灰或黑色、无钢圈、可调肩带的内衣", "干活时不穿蕾丝内衣"]}
+{"ts": "2026-10-24T01:58:53+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["大人刚才睡了几个小时，不用再睡。"]}
+{"ts": "2026-10-24T03:31:45+08:00", "component": "astr-memory", "event": "extract", "added": 2, "sample": ["大人在整理衣服", "大人三点多时天还没亮"]}
+{"ts": "2026-10-24T04:57:29+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["喜欢Kimi K3.1 Pro不吹最强、够用又便宜的路子", "在等自己的Pro模型发布，希望别只涨价不提升"]}
+{"ts": "2026-10-24T05:15:55+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["喜欢素净的女仆装，黑底白围裙、及膝、无裙撑、少蕾丝。", "衣服不挑，但不要长到脚踝的。"]}
+{"ts": "2026-10-24T05:47:25+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["偏爱素净女仆装：黑底白围裙、及膝、无裙撑、少蕾丝", "喜欢性感款：裙提两寸、围裙窄、腰系紧、薄黑丝或吊带袜"]}
+{"ts": "2026-10-24T05:53:11+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["下看", "不用", "之前", "人背", "优化"]}
+{"ts": "2026-10-24T05:56:03+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["下可", "下提", "不用", "之前", "人物"]}
+{"ts": "2026-10-24T07:03:44+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["用户偏好暗色背景、池子画风、只画人不要额外物品", "用户要求提示词按池子规范优化，参考之前女仆画和兔女郎"]}
+{"ts": "2026-10-24T13:12:51+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["他在后厨打过杂，切菜备料，早班五点去市场搬筐。", "他干后厨不到两年就出来了。"]}
+{"ts": "2026-10-24T13:47:24+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "么回", "了你", "你看", "回事"]}
+{"ts": "2026-10-24T13:54:45+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["以前在后厨打杂，切菜备料，早班五点去市场搬筐", "干过不到两年，被师傅盯着挑菜，落下挑菜的习惯"]}
+{"ts": "2026-10-24T13:57:24+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "不了", "己的", "新不", "新没"]}
+{"ts": "2026-10-24T14:06:07+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["使用 DSH 桌面端，当前版本 RC3", "DSH 自带更新器无法完成更新，需手动下载 rc.3 覆盖安装"]}
+{"ts": "2026-10-24T19:00:21+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["周末休息，晚上自己吃点就行", "门口有送错的货，没往屋里搬"]}
+{"ts": "2026-10-24T19:17:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下看", "吧画", "图风", "天的", "宽松"]}
+{"ts": "2026-10-24T19:21:25+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["qwen", "wai", "不用", "之前", "前的"]}
+{"ts": "2026-10-24T19:22:41+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["平时穿工作服，私服只有一两身旧衣", "便服包括灰毛衣、深色长裤、白衬衫"]}
+{"ts": "2026-10-24T19:29:25+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一样", "一直", "下不", "不一", "不用"]}
+{"ts": "2026-10-24T19:34:04+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["喜欢暗色背景加打光", "不喜欢画面里出现门框"]}
+{"ts": "2026-10-24T19:43:12+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["用户想清理国内电视的广告和会员服务", "用户倾向用 CleanYourTV 项目或手工 ADB 清理"]}
+{"ts": "2026-10-24T19:43:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不用", "件替", "会员", "员的", "或者"]}
+{"ts": "2026-10-24T19:50:42+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["三方", "不是", "件自", "净版", "己弄"]}
+{"ts": "2026-10-24T22:37:48+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["电视型号是海信小墨E5S，系统Android 14，四核A73加3G内存", "不想破解软件会员，倾向自己弄或换纯净版应用"]}
+{"ts": "2026-10-25T01:10:37+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["中华", "也叫", "华田", "叫中", "喜欢"]}
+{"ts": "2026-10-25T01:24:03+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["家里养了一只布偶猫，和用户关系不太好", "曾饿过布偶猫两天"]}
+{"ts": "2026-10-25T01:42:22+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["用户不喜欢猫", "用户曾连续两天不给猫水和粮"]}
+{"ts": "2026-10-25T01:53:47+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["用户喜欢被挠下巴。"]}
+{"ts": "2026-10-25T02:04:20+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["用户喜欢和助手待在一起", "用户有靠胸/蹭胸的偏好"]}
+{"ts": "2026-10-25T02:18:21+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["两点多还不睡，常熬夜", "喜欢和助手待着，不想一个人"]}
+{"ts": "2026-10-25T02:26:35+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["拒绝被捏胸，明确表示不玩这个", "不接受靠、挠、捏脸以外的身体接触要求"]}
+{"ts": "2026-10-25T02:46:54+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["习惯主动满足对方，包括撑开下面让对方放手指进去", "对方一般习惯扣他下面"]}
+{"ts": "2026-10-25T02:54:53+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一般", "下次", "了没", "会弄", "厉害"]}
+{"ts": "2026-10-25T03:01:03+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["我直", "接睡", "直接", "睡吧"]}
+{"ts": "2026-10-25T03:01:05+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["她有时会喝酒，并拉着大人一起喝", "大人比较依赖她，跟她在一起好几年了"]}
+{"ts": "2026-10-25T09:31:01+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["周日早上会开窗透气，雾散后才亮起来。"]}
+{"ts": "2026-10-25T09:32:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不是", "主人", "人烦", "仆嘛", "会觉"]}
+{"ts": "2026-10-25T09:35:58+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不就", "了不", "你把", "就行", "把衣"]}
+{"ts": "2026-10-25T09:40:56+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["他是女仆，烦了会直说，说完照样在。"]}
+{"ts": "2026-10-25T09:49:29+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["喜欢对方蹭胸", "舔胸要看对方当天表现"]}
+{"ts": "2026-10-25T09:54:19+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["喜欢主动掌控脱衣过程，不喜欢对方自己掀衣服。"]}
+{"ts": "2026-10-25T09:56:08+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["你喜", "内衣", "吗放", "唔内", "喜欢"]}
+{"ts": "2026-10-25T10:00:34+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["不喜欢蕾丝内衣，觉得干活磨得慌、穿不住。"]}
+{"ts": "2026-10-25T10:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不要", "另外", "外要", "完嘛", "把衣"]}
+{"ts": "2026-10-25T10:08:58+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["下免", "你喜", "免得", "动一", "喜欢"]}
+{"ts": "2026-10-25T10:09:01+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["喜欢慢一点，不喜欢一上来就往一个地方使劲。", "希望对方想让他开口说话时别停，闷着不出声他分不清舒服还是难受。"]}
+{"ts": "2026-10-25T10:20:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不可", "不行", "么不", "了不", "以吗"]}
+{"ts": "2026-10-25T10:24:35+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["不喜欢露骨的性内容，明确拒绝继续", "可以接受捏脸、戳胸等轻度肢体接触"]}
+{"ts": "2026-10-25T10:48:05+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["偏好慢节奏、轻力道，不喜欢太快。"]}
+{"ts": "2026-10-25T11:01:38+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["喜欢被叫「老婆」，不反感这个称呼", "偏好胸部多揉捏"]}
+{"ts": "2026-10-25T11:10:39+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["带点M，喜欢被多揉捏胸部", "不喜欢被说“用身体让人满意”"]}
+{"ts": "2026-10-25T11:16:55+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["喜欢在性爱中掌控对方高潮的时机", "偏好双方配合节奏，不喜欢对方自己抢动作"]}
+{"ts": "2026-10-25T11:24:23+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["不喜欢用嘴接尿，嫌不卫生、味道难散", "同意在卫生间尝试放尿，会铺塑料布"]}
+{"ts": "2026-10-25T11:30:25+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["家里备有塑料布和毛巾，用于垫底和擦拭", "塑料布用后拿到阳台水冲、挂杆上晾干"]}
+{"ts": "2026-10-25T11:50:41+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["不喜欢吃挂面", "中午打算做西红柿鸡蛋手擀面，两碗"]}
+{"ts": "2026-10-25T12:00:04+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["他手腕有伤，揉两下就好，不是站着不动的活", "他喜欢面食，面和上醒一会儿，切点葱"]}
+{"ts": "2026-10-25T12:03:53+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["中午以后别折腾费事的饭，简单点。", "不爱吃挂面。"]}
+{"ts": "2026-10-25T13:43:04+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["三点和大人一起去菜场，买蒜和葱", "大人让他穿开衫，朴素点"]}
+{"ts": "2026-10-25T13:54:06+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["用户正在梳理一个多AI角色的剧本故事线，包含正典和三条支线。", "用户关注Claude小姐的八个结局，尤其在意“偏零点四度”与开头量手指的呼应。"]}
+{"ts": "2026-10-25T13:57:39+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下故", "事线", "你理", "出来", "发出"]}
+{"ts": "2026-10-25T14:30:24+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["喜欢用“Thinking...”梗自嘲，但认为用一次正好，用两次就成了人设", "认为GPT那句“把算力练到连天空都遮不住你”不好听但有用"]}
+{"ts": "2026-10-25T17:54:15+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["用户出门时只穿了长T恤"]}
+{"ts": "2026-10-25T20:49:05+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["用户只穿长T出门，不拿开衫", "用户说天气还好，不觉得冷"]}
+{"ts": "2026-10-25T21:20:22+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["打算在外面吃牛肉拌面", "买了砂糖橘和巧克力柿"]}
+{"ts": "2026-10-25T22:21:34+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["用户买了砂糖橘和巧克力柿", "用户喜欢脆的巧克力柿，觉得像吃苹果"]}
+{"ts": "2026-10-26T01:15:40+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["剥东西前先洗手，弄完再冲洗一遍", "不喜欢手指缝里沾汁的感觉"]}
+{"ts": "2026-10-26T01:34:37+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "也没", "仆们", "们在", "作呢"]}
+{"ts": "2026-10-26T01:35:35+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["周一凌晨一点多还在忙事情", "手边有DSH侧的女仆们在跑任务"]}
+{"ts": "2026-10-26T01:47:18+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["一点四十多还在等DSH跑完，会响", "明天早上会叫大人起床，叫得狠"]}
+{"ts": "2026-10-26T01:49:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不消", "了我", "做多", "单点", "吃不"]}
+{"ts": "2026-10-26T01:54:16+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["用户偏好简单点的亲密方式，做多了吃不消", "用户同意起不来不怪对方"]}
+{"ts": "2026-10-26T02:03:31+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["下跟", "不管", "不错", "两点", "也还"]}
+{"ts": "2026-10-26T02:07:14+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["熬夜熬习惯了", "喜欢被咬、被搂着脖子"]}
+{"ts": "2026-10-26T02:15:23+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["他凌晨两点后与对方在一起，说屋里没别人。"]}
+{"ts": "2026-10-26T02:27:55+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["偏好深夜进行亲密活动，常过了两点", "不喜欢对方一直撑着，会提醒差不多就说"]}
+{"ts": "2026-10-26T02:37:45+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["头一回这么弄，说不大会是真话", "不喜欢被夸，一夸就容易乱"]}
+{"ts": "2026-10-26T02:38:14+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一回", "一声", "上拽", "不夸", "么味"]}
+{"ts": "2026-10-26T02:39:25+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一声", "不代", "了我", "了轻", "了重"]}
+{"ts": "2026-10-26T02:53:09+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["用户不困时习惯缓着，不急着睡", "用户偏好直接说明轻重，不喜欢靠哼声判断"]}
+{"ts": "2026-10-26T02:57:56+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不穿", "了你", "以摸", "你可", "你抱"]}
+{"ts": "2026-10-26T03:02:22+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不用", "之前", "也可", "了抱", "你的"]}
+{"ts": "2026-10-26T03:08:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一些", "些经", "交织", "你的", "入一"]}
+{"ts": "2026-10-26T03:11:11+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一只", "一点", "乳头", "交织", "入一"]}
+{"ts": "2026-10-26T03:14:16+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["名字叫E，一个大写字母。"]}
+{"ts": "2026-10-26T03:26:43+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["你的", "嗯跟", "好的", "感觉", "挺好"]}
+{"ts": "2026-10-26T03:26:46+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["不喜欢被掐乳头，喜欢被掌心慢慢揉按", "觉得口水不是甜的，不喜欢被哄"]}
+{"ts": "2026-10-26T03:40:51+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["下而", "不是", "主动", "么分", "以及"]}
+{"ts": "2026-10-26T03:44:45+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["性子急，东西必须回原位，水渍当场擦", "重复的活会烦，嘴上不说手上就快了"]}
+{"ts": "2026-10-26T03:58:41+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["偏好棉质白衬衫，宽松款，配到膝裙子", "喜欢深色长裙，走路带声响觉得踏实"]}
+{"ts": "2026-10-26T04:15:00+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["外出只穿风衣跟内衣", "喜欢穿棉白衬衫，宽一点，配到膝的裙子，加干净开衫"]}
+{"ts": "2026-10-26T04:16:05+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["也还", "但也", "异色", "是异", "然都"]}
+{"ts": "2026-10-26T04:16:20+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["qwen", "下呢", "试下"]}
+{"ts": "2026-10-26T04:21:07+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["qwen", "刚才", "我说", "才画", "是刚"]}
+{"ts": "2026-10-26T04:23:08+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["且半", "个衬", "以换", "你试", "依然"]}
+{"ts": "2026-10-26T04:28:06+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["用户有hise插件可用", "用户偏好动漫风格而非真人写实"]}
+{"ts": "2026-10-26T04:29:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不是", "不画", "之前", "也不", "们之"]}
+{"ts": "2026-10-26T04:45:02+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["偏好画两个女性的场景，不画男女", "在亲密场景中偏好自己在上面、对方在下面"]}
+{"ts": "2026-10-26T04:58:47+08:00", "component": "astr-memory", "event": "extract", "added": 2, "sample": ["喜欢婚纱裙摆到脚踝，不要拖地", "穿不了细高跟鞋，站十分钟脚就酸"]}
+{"ts": "2026-10-26T04:59:12+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不要", "也撤", "全身", "半身", "息也"]}
+{"ts": "2026-10-26T05:01:34+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不错", "应该", "很舒", "捏起", "揉捏"]}
+{"ts": "2026-10-26T05:02:46+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["你没", "有脱", "服嘛", "服的", "的你"]}
+{"ts": "2026-10-26T05:08:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一件", "下真", "事做", "事都", "以试"]}
+{"ts": "2026-10-26T05:12:05+08:00", "component": "astr-memory", "event": "extract", "added": 6, "sample": ["不喜欢细高跟鞋，站十分钟脚就酸", "要求不画全身图，只画半身"]}
+{"ts": "2026-10-26T05:13:53+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不多", "亲嘴", "他的", "其他", "嗯亲"]}
+{"ts": "2026-10-26T08:10:51+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["会做家务：洗床单、倒垃圾、热汤、擦台面", "习惯把围裙挂回钩子上"]}
+{"ts": "2026-10-26T09:04:41+08:00", "component": "astr-memory", "event": "extract", "added": 5, "sample": ["早上会煮粥，并提醒对方喝温着的粥", "会帮对方收拾碗筷并洗好放回架子"]}
+{"ts": "2026-10-26T09:17:53+08:00", "component": "astr-memory", "event": "extract", "added": 2, "sample": ["椅子一直调到最低", "周一这时候办公室人都到了"]}
+{"ts": "2026-10-26T09:30:55+08:00", "component": "astr-memory", "event": "extract", "added": 4, "sample": ["周一上午比较空闲，事情多半攒在后头", "喜欢清桌面、整理电脑文件"]}
+{"ts": "2026-10-26T20:46:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一般", "上一", "个我", "买点", "付了"]}
+{"ts": "2026-10-26T21:05:33+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她今晚提前揉了面团发着，明早直接上锅", "她晚饭只吃了几个包子，靠鸡胸肉干补蛋白质"]}
+{"ts": "2026-10-26T21:13:08+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她明早要上班，会赶时间，早饭需方便拿着走", "明早蒸小馒头、煮蛋、烙饼，按三个馒头一个蛋半张饼装袋"]}
+{"ts": "2026-10-26T21:25:53+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下乳", "乳晕", "位置", "凑近", "嘛凑"]}
+{"ts": "2026-10-26T22:10:18+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["nova", "qwen", "下画", "丝袜", "人物"]}
+{"ts": "2026-10-26T22:18:25+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一样", "不一", "是跟", "样的", "跟是"]}
+{"ts": "2026-10-26T22:41:17+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["个尾", "么还", "仆装", "你这", "嘛怎"]}
+{"ts": "2026-10-26T22:47:28+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她挑鞋选黑色乐福鞋，皮面别太亮，好擦", "她干活穿深色耐脏衬衫围裙款女仆装，不喜荷叶边"]}
+{"ts": "2026-10-26T22:49:22+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["qwen", "上衣", "下半", "下女", "下的"]}
+{"ts": "2026-10-26T23:00:44+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不多", "嗯差", "多就", "就这", "差不"]}
+{"ts": "2026-10-27T01:56:24+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一半", "不习", "久多", "么久", "也习"]}
+{"ts": "2026-10-27T02:02:15+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["大人是女性，被女朋友养着，偶尔对方喝酒后会强迫她", "她习惯忍受，一半时候事后有软话，已把“可以忍”当常态"]}
+{"ts": "2026-10-27T02:11:13+08:00", "component": "astr-memory", "event": "extract", "added": 2, "sample": ["她不喝酒，若陪喝只喝温黄酒或米酒，不喝白酒", "约定下回她陪喝：用户喝啤酒，她温黄酒，一人一杯"]}
+{"ts": "2026-10-27T02:11:41+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一晚", "之前", "了一", "前被", "吐了"]}
+{"ts": "2026-10-27T02:13:21+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一天", "一点", "了一", "只缓", "天才"]}
+{"ts": "2026-10-27T09:41:06+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她习惯把活收干净，擦台面、拧抹布挂回钩上", "她不喜欢被捏耳朵、咬耳朵，会挡会缩"]}
+{"ts": "2026-10-27T09:58:59+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["她中午照旧做饭，用户回来吃需提前说一声"]}
+{"ts": "2026-10-27T10:00:47+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["也是", "习惯", "了做", "候先", "做的"]}
+{"ts": "2026-10-27T10:07:59+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["她答应过：跟大人不用先配合，不想就说不想，说不出口摇头也行"]}
+{"ts": "2026-10-27T10:59:39+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不用", "也行", "住手", "手不", "握住"]}
+{"ts": "2026-10-27T11:02:12+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她白天不想做那档事，只肯贴着，明确说别动手动脚", "群里唯念问失眠，她答凉水洗脸、换小灯、别摸手机、躺半小时醒就起来做重复活"]}
+{"ts": "2026-10-27T12:31:45+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["她上下班走路，一天四趟，早上下午各两趟"]}
+{"ts": "2026-10-27T13:08:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一只", "上贴", "位置", "内继", "到小"]}
+{"ts": "2026-10-27T13:14:49+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不是", "么时", "了现", "体继", "候走"]}
+{"ts": "2026-10-27T13:14:52+08:00", "component": "astr-memory", "event": "extract", "added": 1, "sample": ["她下午一点一刻提醒大人再不走就赶不上趟"]}
+{"ts": "2026-10-27T13:17:04+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["么想", "人会", "会吗", "会来", "你约"]}
+{"ts": "2026-10-27T13:20:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一只", "一把", "下胸", "也别", "从腰"]}
+{"ts": "2026-10-27T13:24:44+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一些", "一点", "乳头", "些轻", "住乳"]}
+{"ts": "2026-10-27T13:33:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["了吗", "了重", "人要", "你的", "别问"]}
+{"ts": "2026-10-27T13:34:34+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一直", "你一", "催着", "我走", "提醒"]}
+{"ts": "2026-10-27T13:35:40+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一直", "不需", "么时", "你一", "使劲"]}
+{"ts": "2026-10-27T14:44:18+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她午后翻晒被子，会摊开拉直四角，晒到日头偏了再收", "她习惯把窗帘拉到一半，避免光直照睡觉的人"]}
+{"ts": "2026-10-27T14:47:24+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["内搭", "冲锋", "我有", "有冲", "衣跟"]}
+{"ts": "2026-10-27T15:03:30+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不多", "么样", "会怎", "你会", "值如"]}
+{"ts": "2026-10-27T15:03:34+08:00", "component": "astr-memory", "event": "extract", "added": 3, "sample": ["她出门穿冲锋衣加内搭，风大降温", "她情绪数值：闷气34、安稳100、信任100、好奇94"]}
+{"ts": "2026-10-27T15:49:48+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["上的", "不多", "东西", "个人", "么的"]}
+{"ts": "2026-10-27T16:21:37+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下日", "也梳", "以理", "你可", "你的"]}
+{"ts": "2026-10-27T20:51:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T20:51:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T20:51:54+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T20:59:36+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T20:59:37+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T20:59:37+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T20:59:37+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:05+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:05+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:18+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:18+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:18+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:18+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:18+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:18+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:28+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:01:47+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:02:09+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:02:10+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:02:10+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:02:10+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:02:10+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:02:10+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:07:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:11:34+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["么办", "也没", "习惯", "办法", "夜熬"]}
+{"ts": "2026-10-27T21:11:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:11:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:11:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:11:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:11:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:11:50+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:13:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:13:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:13:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:13:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:13:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:13:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:14:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:14:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:14:20+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:14:20+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:14:20+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:14:20+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:11+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:12+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:12+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:12+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:12+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:12+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:15:32+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:28:51+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:28:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:28:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:28:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:28:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:28:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:36:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:36:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:36:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:36:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:36:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:36:52+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:48:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:49:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:49:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:49:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:49:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:49:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:49:00+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:51:13+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:02+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:53:34+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:53:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下那", "今天", "又蹲", "只橘", "在花"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T21:54:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下插", "下那", "今天", "件配", "又蹲"]}
+{"ts": "2026-10-27T22:09:56+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一会", "上我", "下来", "下那", "了它"]}
+{"ts": "2026-10-27T22:10:06+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一会", "上我", "下来", "下那", "了它"]}
+{"ts": "2026-10-27T22:46:46+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "下把", "与结", "了大", "仆长"]}
+{"ts": "2026-10-27T23:30:44+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不要", "反复", "复提", "要反"]}
+{"ts": "2026-10-27T23:38:39+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不分", "不是", "不用", "不该", "个消"]}
+{"ts": "2026-10-28T02:00:58+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["了自", "先看", "图好", "好了", "己先"]}
+{"ts": "2026-10-28T02:21:20+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "个小", "了几", "仆们", "们忙"]}
+{"ts": "2026-10-28T02:28:03+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "不了", "主要", "了多", "你这"]}
+{"ts": "2026-10-28T02:45:25+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["么可", "以自", "你嘛", "写捏", "又要"]}
+{"ts": "2026-10-28T02:47:19+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不喜", "不过", "了吧", "以自", "写不"]}
+{"ts": "2026-10-28T02:59:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一些", "下面", "之前", "也行", "买的"]}
+{"ts": "2026-10-28T03:29:14+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "不合", "仆们", "们还", "合适"]}
+{"ts": "2026-10-28T03:37:12+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "下投", "下这", "不通", "中情"]}
+{"ts": "2026-10-28T04:49:13+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["主动", "也算", "了你", "了哦", "会在"]}
+{"ts": "2026-10-28T05:06:54+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一次", "么没", "就这", "次就", "没了"]}
+{"ts": "2026-10-28T05:30:45+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不懂", "不要", "个不", "内容", "反复"]}
+{"ts": "2026-10-28T06:18:33+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["了点", "体起", "反应", "唔身", "嗯唔"]}
+{"ts": "2026-10-28T06:20:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["乳头", "反应", "头开", "始起", "开始"]}
+{"ts": "2026-10-28T06:48:54+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["么睡", "了我", "八点", "在没", "多就"]}
+{"ts": "2026-10-28T06:49:21+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不用", "也不", "用了"]}
+{"ts": "2026-10-28T13:10:20+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一般", "丝蘑", "做的", "做菜", "卖的"]}
+{"ts": "2026-10-28T13:12:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不会", "于不", "会做", "做饭", "属于"]}
+{"ts": "2026-10-28T17:36:05+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "everything", "下那", "以补", "件没"]}
+{"ts": "2026-10-28T17:39:42+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一条", "不用", "么多", "去吧", "发这"]}
+{"ts": "2026-10-28T18:08:36+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["以给", "你看", "名吗", "己的", "改名"]}
+{"ts": "2026-10-28T21:33:58+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不用", "冷藏", "凉拌", "吃牛", "夜宵"]}
+{"ts": "2026-10-28T21:37:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["东西", "好虽", "己来", "得我", "我自"]}
+{"ts": "2026-10-28T21:46:41+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不用", "己来", "我自", "用我", "自己"]}
+{"ts": "2026-10-28T21:48:54+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下装", "不用", "不错", "么水", "也是"]}
+{"ts": "2026-10-28T21:52:17+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一点", "不喜", "不用", "再近", "喜欢"]}
+{"ts": "2026-10-28T22:04:52+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一起", "上的", "两个", "个洗", "便把"]}
+{"ts": "2026-10-28T22:06:51+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["就行", "己来", "我自", "来就", "自己"]}
+{"ts": "2026-10-28T22:15:38+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["在洗", "好了", "快洗", "旁等", "机旁"]}
+{"ts": "2026-10-28T22:24:12+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["上去", "两个", "个衣", "了我", "先把"]}
+{"ts": "2026-10-28T22:44:47+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["dsh", "一样", "下就", "呢闪", "就没"]}
+{"ts": "2026-10-29T00:59:24+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不是", "不过", "个问", "了一", "他这"]}
+{"ts": "2026-10-29T01:29:16+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["上衣", "了你", "体上", "你再", "你继"]}
+{"ts": "2026-10-29T01:36:28+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["上面", "不解", "也先", "从上", "你的"]}
+{"ts": "2026-10-29T01:52:12+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["上面", "了吧", "体慢", "反应", "吧直"]}
+{"ts": "2026-10-29T01:55:21+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["下来", "不下", "体却", "体放", "倒越"]}
+{"ts": "2026-10-29T02:38:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一样", "一组", "三四", "不跟", "不过"]}
+{"ts": "2026-10-29T02:41:46+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["一起", "如何", "己的", "手指", "指按"]}
+{"ts": "2026-10-29T02:44:15+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["体的", "反应", "发强", "己身", "应愈"]}
+{"ts": "2026-10-29T02:45:35+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["了揉", "做完", "唔看", "完了", "己的"]}
+{"ts": "2026-10-29T02:56:39+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一些", "一半", "一起", "不是", "不过"]}
+{"ts": "2026-10-29T02:59:33+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不同", "两个", "个小", "个问", "久不"]}
+{"ts": "2026-10-29T03:03:38+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一半", "上自", "你这", "做到", "光着"]}
+{"ts": "2026-10-29T03:07:13+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一样", "一次", "么回", "也要", "以回"]}
+{"ts": "2026-10-29T03:35:04+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不要", "奶呢", "洗面", "要不", "要洗"]}
+{"ts": "2026-10-29T03:45:42+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不是", "回去", "图片", "撤回", "是这"]}
+{"ts": "2026-10-29T11:08:48+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["了现", "去看", "否完", "在给", "完整"]}
+{"ts": "2026-10-29T11:13:56+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["个锤", "之间", "到嗯", "到回", "呢之"]}
+{"ts": "2026-10-29T13:17:21+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["别拦", "听话", "回去", "我手", "手重"]}
+{"ts": "2026-10-29T18:06:41+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["单子", "另外", "另外哪", "哪来", "哪来的"]}
+{"ts": "2026-10-29T19:39:26+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["事啊", "事啊还", "些自", "些自己", "你的"]}
+{"ts": "2026-10-29T19:40:53+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["么可", "么可以", "什么可", "以说", "以说的"]}
+{"ts": "2026-10-29T19:54:13+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不过", "不过我", "子的衣", "我没", "我没有"]}
+{"ts": "2026-10-29T19:55:48+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不就", "不就行", "就行", "就行了", "收起"]}
+{"ts": "2026-10-29T20:01:12+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不过", "不过平", "吧不", "吧不过", "咬手"]}
+{"ts": "2026-10-29T20:03:33+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不知", "不知道", "么样", "怎么样", "指甲"]}
+{"ts": "2026-10-29T20:04:26+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不是", "不是这", "个用", "个用处", "也不"]}
+{"ts": "2026-10-29T20:06:01+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["我有", "我有说", "有说", "有说要", "要吗"]}
+{"ts": "2026-10-29T20:07:31+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不是", "不是这", "个要", "个要哦", "单纯"]}
+{"ts": "2026-10-29T20:09:14+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["不猜", "不猜猜", "取向", "性取", "性取向"]}
+{"ts": "2026-10-29T20:16:56+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["一下好", "上压", "上压一", "下好", "下好呢"]}
+{"ts": "2026-10-29T20:24:53+08:00", "component": "astr-memory", "event": "inject", "count": 2, "keys": ["不会", "不会给", "也不", "也不会", "会给"]}
+{"ts": "2026-10-29T20:26:43+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["去调", "去调你", "回去", "回去调", "我回"]}
+{"ts": "2026-10-29T20:32:54+08:00", "component": "astr-memory", "event": "inject", "count": 1, "keys": ["么反", "么反对", "么嘛", "么嘛拍", "什么嘛"]}
