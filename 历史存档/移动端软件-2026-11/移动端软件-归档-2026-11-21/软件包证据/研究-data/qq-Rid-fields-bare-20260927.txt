@@ -1,0 +1,4 @@
+== classes33.dex | Lcom/tencent/mobileqq/R$id; | super=Ljava/lang/Object; | fields=0
+   FIELDS: 
+   METHODS(1): <init>
+# DexListFields dex=36 classes=374845
