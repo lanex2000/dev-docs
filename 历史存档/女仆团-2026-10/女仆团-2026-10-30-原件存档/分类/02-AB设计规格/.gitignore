@@ -1,0 +1,7 @@
+*.bak
+*.old
+*.tmp
+~$*
+.DS_Store
+__pycache__/
+*.pyc
