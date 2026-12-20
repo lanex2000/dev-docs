@@ -1,0 +1,11 @@
+=== b24 (4E fix) cycle 01:56:46 ===
+01:56:57  build ok=True
+01:57:29  LSPATCH ok 32s  size=635714052B  SHA256=E88DD6BC39C6A01E…
+01:57:29  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b24-4E.apk
+01:58:37  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+01:58:37  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+01:58:37  | ③ 信标（[build-beacon]） | 2 | PASS |
+01:58:37  | ④ 状态转储（hook-dump） | 09-28 01:58:07.486 I/QAuxv   (12688): [hook-dump] total=314 errors=0 silent=0 | PASS |
+01:58:37  | 附 截断缓存（is not zip） | 0 | PASS |
+01:58:54  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+01:58:54  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b24-4E-20260928-015730.md
