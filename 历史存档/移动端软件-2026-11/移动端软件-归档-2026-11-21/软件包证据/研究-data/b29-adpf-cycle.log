@@ -1,0 +1,12 @@
+=== b29（ADPF）03:05:41 ===
+03:06:05  build ok=True
+03:06:32  LSPATCH ok 26s  size=622024705B  SHA256=FD74F07084BC13B0…
+03:06:32  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b29-adpf.apk
+03:07:36  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+03:07:36  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+03:07:36  | ③ 信标（[build-beacon]） | 2 | PASS |
+03:07:36  | ④ 状态转储（hook-dump） | 09-28 03:07:06.774 I/QAuxv   (32278): [hook-dump] total=315 errors=0 silent=0 | PASS |
+03:07:36  | 附 截断缓存（is not zip） | 0 | PASS |
+03:07:53  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+03:07:53  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b29-adpf-20260928-030632.md
+03:07:53  logcat 里 adpf 行数=2
