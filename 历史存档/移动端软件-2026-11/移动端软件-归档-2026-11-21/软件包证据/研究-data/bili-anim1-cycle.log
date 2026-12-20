@@ -1,0 +1,19 @@
+=== B站 动画小样#1 装机 01:48:46 ===
+01:48:46  装前版本=    versionName=8.10.0
+01:48:58  install: Performing Incremental Install Performing Streamed Install Success  (12s)
+01:48:59  装后版本=    versionName=8.10.0
+01:49:17  前台=mCurrentFocus=Window{85bc288 u0 tv.danmaku.bili/tv.danmaku.bili.MainActivityV2}
+01:49:23  改后件：bili-01-home.png(491587) / bili-02-home-scrolled.png(522692) / bili-gfxinfo-after.txt(50004)
+01:49:23  --- 返回回归 sweep ---
+01:50:46    轮 4   .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1061ms  INVALID(连续3次未变)
+01:50:46    轮 5   .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1052ms  INVALID(连续3次未变)
+01:50:46    轮 6   .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1042ms  INVALID(连续3次未变)
+01:50:46    轮 7   .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1027ms  INVALID(连续3次未变)
+01:50:46    轮 8   .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1044ms  INVALID(连续3次未变)
+01:50:46    轮 9   .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1079ms  INVALID(连续3次未变)
+01:50:46    轮 10  .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1010ms  INVALID(连续3次未变)
+01:50:46    轮 11  .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1010ms  INVALID(连续3次未变)
+01:50:46    轮 12  .MainActivityV2 → .MainActivityV2   屏=[白鹿三级演员/直播/推荐/热门/动画/影视]   1076ms  INVALID(连续3次未变)
+01:50:46  # logcat 命中：IllegalStateException=2 BackInvoked=35 IllegalArgumentException=13   （日志：E:\移动端软件工作区\_work\研究\data\backnav-tv-20260928-014923.log）
+01:50:46  # 小结：无效返回=9  超时=0  异常命中=50
+01:50:46  # 报告：E:\移动端软件工作区\_work\研究\data\backnav-tv-20260928-014923.md
