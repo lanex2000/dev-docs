@@ -1,0 +1,13 @@
+# 数据与历史存档：只登记，不入库（见 00-索引.md）
+数据与媒体/
+历史存档/
+
+# 系统与临时
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.bak
+*.old
+__pycache__/
+node_modules/
