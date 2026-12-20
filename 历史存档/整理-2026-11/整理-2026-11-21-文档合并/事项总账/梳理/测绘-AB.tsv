@@ -1,0 +1,57 @@
+| 插件 | 件 | 行数 | 职责 | 依赖兄弟 | 钩子 |
+| --- | --- | --- | --- | --- | --- |
+| astr-core | abshared.py | 421 | 四件共用纯函数——sha12／push_system／purge_marks | - | - |
+| astr-core | core_archive.py | 266 |  core_archive.py —— 出站入站另存一份� | - | - |
+| astr-core | core_cache.py | 126 |  core_cache.py —— 请求装配处插桩（只� | - | - |
+| astr-core | core_const.py | 457 |  core_const.py —— 机制层共享常量：规� | - | - |
+| astr-core | core_guard.py | 494 |  core_guard.py —— 输出侧规范器：半角� | - | - |
+| astr-core | core_hygiene.py | 627 |  core_hygiene.py —— 洗历史（前缀/时间� | - | - |
+| astr-core | core_inject.py | 153 |  core_inject.py —— 注入通道：运营口径 | - | - |
+| astr-core | core_merge.py | 224 |  core_merge.py —— 同会话连发防抖合并� | - | - |
+| astr-core | core_toolguard.py | 112 |  core_toolguard.py —— 工具调用前护栏： | - | - |
+| astr-core | main.py | 122 |  main.py —— astr-core 插件入口：只放合 | - | event_message_type,on_astrbot_loaded,on_decorating_result,on_llm_request,on_llm_response,on_plugin_unloaded,on_using_llm_tool |
+| astr-core | pluginlog.py | 100 | 四件统一的插件日志——时间／件名／级别／ | - | - |
+| astr-memory | abshared.py | 421 | 四件共用纯函数——sha12／push_system／purge_marks | - | - |
+| astr-memory | main.py | 139 |  -*- coding: utf-8 -*- main —— astr-memory 插 | - | command,on_llm_request,on_llm_response |
+| astr-memory | memory_const.py | 82 |  -*- coding: utf-8 -*- memory_const —— astr-me | - | - |
+| astr-memory | memory_extract.py | 151 |  -*- coding: utf-8 -*- memory_extract —— 抽� | - | - |
+| astr-memory | memory_pack.py | 84 | 把 memory 的「种子／近况／写入」三件能力注� | - | - |
+| astr-memory | memory_select.py | 241 |  -*- coding: utf-8 -*- memory_select —— 选条 | - | - |
+| astr-memory | memory_store.py | 555 |  -*- coding: utf-8 -*- memory_store —— memory. | - | - |
+| astr-memory | pluginlog.py | 100 | 四件统一的插件日志——时间／件名／级别／ | - | - |
+| astr-pulse | abshared.py | 421 | 四件共用纯函数——sha12／push_system／purge_marks | - | - |
+| astr-pulse | main.py | 565 | 插件壳——注册钩子/命令/后台心跳，把 store� | - | command,event_message_type,llm_tool,on_astrbot_loaded,on_llm_request,on_llm_response,on_plugin_loaded,on_plugin_unloaded |
+| astr-pulse | pluginlog.py | 100 | 四件统一的插件日志——时间／件名／级别／ | - | - |
+| astr-pulse | pulse_arbiter.py | 334 | 看状态定动作——over_hits_table／over_level_table� | - | - |
+| astr-pulse | pulse_archive.py | 125 | pulse 直发（NapCat）绕过了 astr-core 的 ChatArchive  | - | - |
+| astr-pulse | pulse_beat.py | 602 | EngineMixin 的每拍/心跳/动作/发送编排；演化在 | - | - |
+| astr-pulse | pulse_compose.py | 1097 | 生成与发送——prompt 拼装、模型调用、发前� | - | - |
+| astr-pulse | pulse_const.py | 233 |  -*- coding: utf-8 -*- pulse_const —— P6 拆� | - | - |
+| astr-pulse | pulse_drives.py | 428 |  pulse_drives.py —— P6 拆件（纯搬运，� | - | - |
+| astr-pulse | pulse_engine.py | 876 | EngineMixin 的每拍/心跳/动作/发送编排；演化在 | - | - |
+| astr-pulse | pulse_gates.py | 37 | 只判不改——_over_level 把强度折成 over／peak， | - | - |
+| astr-pulse | pulse_memory.py | 88 | pulse 原来直接读 astr-memory/data/memory.md。改成只 | - | - |
+| astr-pulse | pulse_pools.py | 964 |  pulse_pools.py —— 文本池与容器常量（ | - | - |
+| astr-pulse | pulse_pools_scene.py | 166 | W10 扩充 48 条与跨套开场 20 条的池子＋选句纯 | - | - |
+| astr-pulse | pulse_rules.py | 121 |  pulse_rules.py —— P6 拆件（纯搬运，字 | - | - |
+| astr-pulse | pulse_store.py | 676 | 存储——建表迁移、状态读写、日志/快照/提� | - | - |
+| astr-pulse | pulse_tables.py | 158 | 执行顺序 STAGES／段归属 STAGE_OF／深档门 DEEP_GA | - | - |
+| astr-pulse | pulse_text.py | 820 | 装配——boost_*、_pick_slot_variants、部件与修饰� | - | - |
+| astr-pulse | pulse_text_guards.py | 490 | 只判不改——prior_* 前情核验、_is_warm、_check_m | - | - |
+| astr-pulse | pulse_tick.py | 688 | 表驱动演化——_WHEN/_SCALE/DRIVE_TABLE、噪声流、 | - | - |
+| astr-pulse | pulse_watch.py | 157 |  pulse_watch.py —— 掉线看护：读 NapCat � | - | - |
+| astr-tools | abshared.py | 421 | 四件共用纯函数——sha12／push_system／purge_marks | - | - |
+| astr-tools | main.py | 216 |  main.py —— 插件壳：三个类（AstrWebSea | - | llm_tool,on_llm_request |
+| astr-tools | napcat_api.py | 52 |  napcat_api.py —— NapCat/OneBot 底层通道� | - | - |
+| astr-tools | pluginlog.py | 100 | 四件统一的插件日志——时间／件名／级别／ | - | - |
+| astr-tools | scene_probe.py | 227 | 用真链路（context.get_using_provider().text_chat）逐� | - | - |
+| astr-tools | tools_const.py | 133 |  tools_const.py —— 常量/阈值/词表/白名 | - | - |
+| astr-tools | tools_files.py | 185 |  tools_files.py —— 本机文件检索（Everyt | - | - |
+| astr-tools | tools_gates.py | 238 |  tools_gates.py —— S8/S10/S11/S12 闸的纯函 | - | - |
+| astr-tools | tools_imgprobe.py | 144 | 读归档库（只读）+ NapCat 日志，回答三问：有 | - | - |
+| astr-tools | tools_napcat.py | 452 |  tools_napcat.py —— NapCat/OneBot 通道：取 | - | - |
+| astr-tools | tools_paths.py | 28 |  tools_paths.py —— 环境口径：数据根／ | - | - |
+| astr-tools | tools_probe.py | 182 |  tools_probe.py —— 本会话读回：session_t | - | - |
+| astr-tools | tools_props.py | 63 | 从 astr-memory 的 memory.md 里抽「世界书／日常／ | - | - |
+| astr-tools | tools_recall.py | 432 |  tools_recall.py —— 撤回判读与执行（� | - | - |
+| astr-tools | tools_search.py | 252 |  tools_search.py —— 网页搜索与抓取（De | - | - |
