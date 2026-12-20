@@ -1,0 +1,11 @@
+07:34:10  build ok=True
+07:34:33  LSPATCH ok 23s  size=570734253B  SHA256=8110B09B4F571DDA…
+07:34:33  产物: E:\移动端软件工作区\_work\out\B类适配\qauxB-487-lspatched-b37-hiderow.apk
+07:35:54  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+07:35:54  | ② 模块加载（日志 Loaded module **或** UI 入口） | 日志=0／UI=有 | PASS |
+07:35:54  | ③ 信标（[build-beacon]） | 0 | ⚠ 未取到（模块已在跑，不判 FAIL） |
+07:35:54  | ④ 状态转储（hook-dump） | 未出现 | ⚠ 未取到（同上） |
+07:35:54  | 附 截断缓存（is not zip） | 0 | PASS |
+07:36:08  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+07:36:08  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b37-hiderow-20260928-073434.md
+07:36:30    抽屉/设置页文本：界面与显示|夜间模式跟随系统|日间模式|夜间模式|字体大小|主页底部导航栏设置|记录与存储|聊天记录管理|备份、迁移|存储空间
