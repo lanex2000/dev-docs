@@ -1,0 +1,57 @@
+--------- beginning of crash
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: [OPLUS]FATAL EXCEPTION: DefaultDispatcher-worker-22
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: Process: tv.danmaku.bili, PID: 28535
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: java.lang.NoClassDefFoundError: Failed resolution of: Ltv/danmaku/bili/ui/splash/ad/model/SplashData;
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at app.revanced.bilibili.patches.json.JSONPatch.b(:24)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at app.revanced.bilibili.patches.json.JSONPatch.parseObjectHook(:1)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at com.alibaba.fastjson.JSON.parseObject(BL:39)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at tv.danmaku.bili.ui.main2.resource.CachedResourceResolver$Companion.a(BL:88)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at tv.danmaku.bili.ui.main2.resource.CachedResourceResolver$Companion$preload$1.invokeSuspend(BL:17)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(BL:9)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at kotlinx.coroutines.F.run(BL:124)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at Li1.l$a.run(BL:4)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at Ni1.h.run(BL:3)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	at kotlinx.coroutines.scheduling.CoroutineScheduler$b.run(BL:96)
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [m0{Cancelling}@39ecd3d, Dispatchers.IO]
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: Caused by: java.lang.ClassNotFoundException: tv.danmaku.bili.ui.splash.ad.model.SplashData
+10-26 01:55:42.418 28535 28587 E OplusExceptionHelper: 	... 10 more
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: FATAL EXCEPTION: main
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: Process: tv.danmaku.bili, PID: 28535
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: java.lang.VerifyError: Verifier rejected class tv.danmaku.bili.MainActivityV2: void tv.danmaku.bili.MainActivityV2.onBackPressed() failed to verify: void tv.danmaku.bili.MainActivityV2.onBackPressed(): [0x0] copyRes1 v0<- result0 type=Undefined (declaration of 'tv.danmaku.bili.MainActivityV2' appears in /data/app/~~Vm3-LPtuaHHCtXx5v8TG_A==/tv.danmaku.bili-MId3llf3duZc-ONik6VFFg==/base.apk!classes34.dex)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at java.lang.Class.newInstance(Native Method)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.AppComponentFactory.instantiateActivity(AppComponentFactory.java:95)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.Instrumentation.newActivity(Instrumentation.java:1463)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4524)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4851)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:242)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:138)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:108)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:85)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3131)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:115)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:302)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:412)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9998)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+10-26 01:55:42.607 28535 28535 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: [OPLUS]FATAL EXCEPTION: main
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: Process: tv.danmaku.bili, PID: 28535
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: java.lang.VerifyError: Verifier rejected class tv.danmaku.bili.MainActivityV2: void tv.danmaku.bili.MainActivityV2.onBackPressed() failed to verify: void tv.danmaku.bili.MainActivityV2.onBackPressed(): [0x0] copyRes1 v0<- result0 type=Undefined (declaration of 'tv.danmaku.bili.MainActivityV2' appears in /data/app/~~Vm3-LPtuaHHCtXx5v8TG_A==/tv.danmaku.bili-MId3llf3duZc-ONik6VFFg==/base.apk!classes34.dex)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at java.lang.Class.newInstance(Native Method)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.AppComponentFactory.instantiateActivity(AppComponentFactory.java:95)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.Instrumentation.newActivity(Instrumentation.java:1463)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4524)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4851)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:242)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:138)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:108)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:85)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3131)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.os.Handler.dispatchMessage(Handler.java:115)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.os.Looper.loopOnce(Looper.java:302)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.os.Looper.loop(Looper.java:412)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at android.app.ActivityThread.main(ActivityThread.java:9998)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at java.lang.reflect.Method.invoke(Native Method)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:613)
+10-26 01:55:42.608 28535 28535 E OplusExceptionHelper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1074)
