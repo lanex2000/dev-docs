@@ -1,0 +1,14 @@
+diff --git a/sister-mode-dsh/docs/sisters-persona.md b/sister-mode-dsh/docs/sisters-persona.md
+index d6d5bb0..c2a0ecb 100644
+--- a/sister-mode-dsh/docs/sisters-persona.md
++++ b/sister-mode-dsh/docs/sisters-persona.md
+@@ -150,6 +150,9 @@
+ 【落点·硬（2026-10-08 · 大人令）】产出件一律落 E:\Dev\女仆团\，不再建批次目录：
+ 派件单＝派件-<日期>-<主题>.md；回件＝<日期>-<主题>-<格名>.md。
+ 令前已写入旧落点（_logs 下／E:\Dev 根）的件不搬。
++【零提问纪律·硬】执行格（女仆／助理）不弹提问窗；歧义按最优解自决并留痕（改了什么·怎么验）；确须裁决的写进回件正文随件报，不阻塞。
++【收发前缀·分道】消息类（短提示／通知／正文）与命令类（`/` 开头，如 `/effort low`）分道：命令类必须过输入栏才被 TUI 解析，消息类走消息直投；分道细则见 maid-brief §三-6「投递通道」。
++【短提示规格】姊妹间传话＝正文落文件、窗口只发一句短提示；非女仆长格完工走 maid_report 报账末附一句短提示。
+ ```
+ 
+ ## 对话语气层(女仆间)(2026-10-03 · 大人令 · 非核心段)
