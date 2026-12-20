@@ -1,0 +1,290 @@
+[
+ {
+  "rel": "_b8_pilot_out.apk",
+  "fam": "B2-B站-中间物-20260930",
+  "size": 233923309,
+  "sha16": "189a6b26a2258dac",
+  "dst": "90-归档\\B2-B站-中间物-20260930\\_b8_pilot_out.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_dex27\\classes27.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 11607640,
+  "sha16": "8102de34b03d0851",
+  "dst": "90-归档\\B2-dex与dump-20260930\\classes27.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_dex27\\dump.txt",
+  "fam": "B2-dex与dump-20260930",
+  "size": 207006549,
+  "sha16": "aee0ea3d03769cca",
+  "dst": "90-归档\\B2-dex与dump-20260930\\dump.txt",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_dex3\\classes3.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 10576048,
+  "sha16": "f62c653b2a939881",
+  "dst": "90-归档\\B2-dex与dump-20260930\\classes3.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_dex3\\dump.txt",
+  "fam": "B2-dex与dump-20260930",
+  "size": 164833249,
+  "sha16": "ac5a80aa977b750b",
+  "dst": "90-归档\\B2-dex与dump-20260930\\dump.txt",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_loader-b1.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 3693220,
+  "sha16": "bed834b8516b7744",
+  "dst": "90-归档\\B2-dex与dump-20260930\\_loader-b1.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_loader-b2.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 3693064,
+  "sha16": "53a4e89c77c16e8d",
+  "dst": "90-归档\\B2-dex与dump-20260930\\_loader-b2.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_loader_orig.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 3646112,
+  "sha16": "16f544f449bb75e3",
+  "dst": "90-归档\\B2-dex与dump-20260930\\_loader_orig.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_loader_patched.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 3693220,
+  "sha16": "bed834b8516b7744",
+  "dst": "90-归档\\B2-dex与dump-20260930\\_loader_patched.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_anim1_signed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 646398126,
+  "sha16": "8810b198d07cb80e",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_anim1_signed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_cutonly.apk.aligned",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 593675402,
+  "sha16": "5a43d55ac26ef99b",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_cutonly.apk.aligned",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_l2_trimmed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 417152647,
+  "sha16": "fcd8cbc2eaba2a56",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_l2_trimmed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_l2_trimmed_spoofed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 429237845,
+  "sha16": "d20dace57db4453a",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_l2_trimmed_spoofed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_l2_trimmed_spoofed2.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 429220801,
+  "sha16": "8fd69349eafa1b3e",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_l2_trimmed_spoofed2.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_l2_trimmed_spoofed2_signed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 432349358,
+  "sha16": "4d0a89708bd14dce",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_l2_trimmed_spoofed2_signed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_l2_trimmed_spoofed_signed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 432365742,
+  "sha16": "86a4124ba3be1a5c",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_l2_trimmed_spoofed_signed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_no3d_nogame.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 593677703,
+  "sha16": "f542d85a4cc0af5c",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_no3d_nogame.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_noUE4.apk.aligned",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 607366817,
+  "sha16": "6a40acde88967068",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_noUE4.apk.aligned",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_noUE4_signed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 607371146,
+  "sha16": "8ad373b76b3d667f",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_noUE4_signed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_tight_noWxa.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 543288603,
+  "sha16": "6e26cdc610ad6d81",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_tight_noWxa.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_tight_noWxa2.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 542399539,
+  "sha16": "5da57b0e9dff4e8c",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_tight_noWxa2.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_qq_tight_signed.apk",
+  "fam": "B2-QQ-APK产物与中间物-20260930",
+  "size": 593689991,
+  "sha16": "585d8fbd7d3a31cf",
+  "dst": "90-归档\\B2-QQ-APK产物与中间物-20260930\\_qq_tight_signed.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_scan\\A.jsonl",
+  "fam": "B2-scan产物-20260930",
+  "size": 21051030,
+  "sha16": "1196c429fec1bac7",
+  "dst": "90-归档\\B2-scan产物-20260930\\A.jsonl",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_scan\\B.jsonl",
+  "fam": "B2-scan产物-20260930",
+  "size": 12706334,
+  "sha16": "7a0d00297054b4be",
+  "dst": "90-归档\\B2-scan产物-20260930\\B.jsonl",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_scan\\C.jsonl",
+  "fam": "B2-scan产物-20260930",
+  "size": 19041466,
+  "sha16": "03c19f12e2beec66",
+  "dst": "90-归档\\B2-scan产物-20260930\\C.jsonl",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_scan\\NoChatSummary.3570.kt",
+  "fam": "B2-scan产物-20260930",
+  "size": 15913,
+  "sha16": "bd90ea565196fa93",
+  "dst": "90-归档\\B2-scan产物-20260930\\NoChatSummary.3570.kt",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_scan\\NoChatSummary.3582.kt",
+  "fam": "B2-scan产物-20260930",
+  "size": 16786,
+  "sha16": "c379632960aa17ba",
+  "dst": "90-归档\\B2-scan产物-20260930\\NoChatSummary.3582.kt",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_scan\\NoChatSummary.recovered.kt",
+  "fam": "B2-scan产物-20260930",
+  "size": 3876,
+  "sha16": "ec96ce744eb98491",
+  "dst": "90-归档\\B2-scan产物-20260930\\NoChatSummary.recovered.kt",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_sign_test_in.apk",
+  "fam": "B2-B站-中间物-20260930",
+  "size": 847,
+  "sha16": "24b39f3375599cee",
+  "dst": "90-归档\\B2-B站-中间物-20260930\\_sign_test_in.apk",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_t37_hide.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 203164,
+  "sha16": "c2176501607c620e",
+  "dst": "90-归档\\B2-dex与dump-20260930\\_t37_hide.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_verify_loader.dex",
+  "fam": "B2-dex与dump-20260930",
+  "size": 3693220,
+  "sha16": "bed834b8516b7744",
+  "dst": "90-归档\\B2-dex与dump-20260930\\_verify_loader.dex",
+  "dstExists": true,
+  "srcGone": true
+ },
+ {
+  "rel": "_ziptest.apk",
+  "fam": "B2-B站-中间物-20260930",
+  "size": 147728373,
+  "sha16": "32b869ed5ea1583a",
+  "dst": "90-归档\\B2-B站-中间物-20260930\\_ziptest.apk",
+  "dstExists": true,
+  "srcGone": true
+ }
+]
