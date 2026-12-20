@@ -1,7 +1,0 @@
-=== B站 intl 小样上机 04:34:12 ===
-04:34:12  装前版本=versionName=3.19.2
-04:34:23  install: Performing Incremental Install Performing Streamed Install Success
-04:34:29  装后版本=versionName=3.19.2
-04:35:41     # logcat 命中：IllegalStateException=1 BackInvoked=30 IllegalArgumentException=12   （日志：E:\移动端软件工作区\_work\研究\data\backnav-intl-20260928-043430.log）
-04:35:41     # 小结：无效返回=10  超时=0  异常命中=43
-04:35:41     # 报告：E:\移动端软件工作区\_work\研究\data\backnav-intl-20260928-043430.md

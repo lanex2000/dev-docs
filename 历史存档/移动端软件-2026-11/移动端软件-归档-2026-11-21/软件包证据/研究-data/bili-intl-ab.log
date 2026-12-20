@@ -1,7 +1,0 @@
-=== B站 intl 返回回归 A/B（batch4 vs anim1）04:35:48 ===
-04:36:00  装 A(batch4): Performing Incremental Install Performing Streamed Install Success
-04:37:33    [A-batch4] # logcat 命中：IllegalStateException=1 BackInvoked=30 IllegalArgumentException=12   （日志：E:\移动端软件工作区\_work\研究\data\backnav-intl-20260928-043621.log）
-04:37:33    [A-batch4] # 小结：无效返回=10  超时=0  异常命中=43
-04:37:33    [A-batch4] # 报告：E:\移动端软件工作区\_work\研究\data\backnav-intl-20260928-043621.md
-04:37:45  装回 B(anim1): Performing Incremental Install Performing Streamed Install Success
-04:37:45  === 完 ===

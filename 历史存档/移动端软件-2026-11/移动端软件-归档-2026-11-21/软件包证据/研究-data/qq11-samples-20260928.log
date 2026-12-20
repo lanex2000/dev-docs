@@ -1,5 +1,0 @@
-=== QQ-11 采样（配置：开关＝开、ADPF 在跑、b29-adpf 装机）03:08:23 ===
-03:09:32  [cold] # 冷启：Status: ok TotalTime: 3427 WaitTime: 3473 ｜ TOTAL PSS = 534052 KB ≈ **521.5 MiB** ｜ TOTAL RSS = 817928 KB ≈ **798.8 MiB**  (perf-scene-mobileqq-cold-20260928-030823.md)
-03:10:35  [home] TOTAL PSS = 562998 KB ≈ **549.8 MiB** ｜ TOTAL RSS = 847708 KB ≈ **827.8 MiB**  (perf-scene-mobileqq-home-20260928-030932.md)
-03:11:44  [cold] # 冷启：Status: ok TotalTime: 3234 WaitTime: 3259 ｜ TOTAL PSS = 602903 KB ≈ **588.8 MiB** ｜ TOTAL RSS = 895404 KB ≈ **874.4 MiB**  (perf-scene-mobileqq-cold-20260928-031036.md)
-03:12:48  [home] TOTAL PSS = 558371 KB ≈ **545.3 MiB** ｜ TOTAL RSS = 851004 KB ≈ **831.1 MiB**  (perf-scene-mobileqq-home-20260928-031144.md)

@@ -1,5 +1,0 @@
-receiver com.bilibili.lib.push.MessageReceiver
-receiver com.bilibili.lib.push.FCMMessageReceiver
-service com.bilibili.lib.push.FCMMessagingService
-activity com.bilibili.lib.push.FCMMessageActivity
-service com.cmic.promopush.push.base.MqttService
