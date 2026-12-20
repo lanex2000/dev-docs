@@ -1,0 +1,101 @@
+== 根散件 top30（按 MiB） ==
+ 1. _qq_anim1_signed.apk | 616.45 MiB | 2026-09-27 17:03
+ 2. _qq_noUE4_signed.apk | 579.23 MiB | 2026-09-27 17:51
+ 3. _qq_noUE4.apk.aligned | 579.23 MiB | 2026-09-27 17:51
+ 4. _qq_tight_signed.apk | 566.19 MiB | 2026-09-27 18:53
+ 5. _qq_no3d_nogame.apk | 566.18 MiB | 2026-09-27 18:06
+ 6. _qq_cutonly.apk.aligned | 566.17 MiB | 2026-09-27 19:41
+ 7. _qq_tight_noWxa.apk | 518.12 MiB | 2026-09-27 22:36
+ 8. _qq_tight_noWxa2.apk | 517.27 MiB | 2026-09-27 22:39
+ 9. _qq_l2_trimmed_spoofed_signed.apk | 412.34 MiB | 2026-09-26 02:19
+10. _qq_l2_trimmed_spoofed2_signed.apk | 412.32 MiB | 2026-09-26 03:18
+11. _qq_l2_trimmed_spoofed.apk | 409.35 MiB | 2026-09-26 02:19
+12. _qq_l2_trimmed_spoofed2.apk | 409.34 MiB | 2026-09-26 03:18
+13. _qq_l2_trimmed.apk | 397.83 MiB | 2026-09-26 03:13
+14. _b8_pilot_out.apk | 223.09 MiB | 2026-09-26 12:55
+15. bili9130-in.apk | 208.36 MiB | 2026-09-25 17:26
+16. _logcat-取证.txt | 186.39 MiB | 2026-09-27 16:42
+17. _ziptest.apk | 140.88 MiB | 2026-09-27 19:18
+18. w64devkit-x64-2.9.1.7z.exe | 58.61 MiB | 2026-09-26 07:01
+19. revanced-cli-4.6.0-fw36.jar | 49.53 MiB | 2026-09-26 09:35
+20. _b10-embedded-qauxv.apk | 21.30 MiB | 2026-09-27 14:22
+21. _b54_mod.apk | 21.30 MiB | 2026-09-28 14:38
+22. _b8-embedded-qauxv.apk | 21.30 MiB | 2026-09-27 14:18
+23. rustup-init.exe | 12.13 MiB | 2026-09-26 06:46
+24. _qq_anim1_signed.apk.idsig | 4.86 MiB | 2026-09-27 17:03
+25. _qq_noUE4_signed.apk.idsig | 4.57 MiB | 2026-09-27 17:51
+26. _qq_no3d_nogame.apk.signed.idsig | 4.47 MiB | 2026-09-27 18:06
+27. _qq_tight_signed.apk.idsig | 4.47 MiB | 2026-09-27 18:53
+28. _qq_tight_noWxa.apk.signed.idsig | 4.09 MiB | 2026-09-27 22:36
+29. _qq_tight_noWxa2.apk.signed.idsig | 4.08 MiB | 2026-09-27 22:39
+30. _b8-embedded-module.apk | 3.82 MiB | 2026-09-27 14:18
+根散件：227 件 / 7552.0 MiB
+== .idsig 全量 ==
+_qq_anim1_signed.apk.idsig | 4.861 MiB | 2026-09-27 17:03
+_qq_l2_trimmed_spoofed2_signed.apk.idsig | 3.255 MiB | 2026-09-26 03:18
+_qq_l2_trimmed_spoofed_signed.apk.idsig | 3.255 MiB | 2026-09-26 02:19
+_qq_no3d_nogame.apk.signed.idsig | 4.466 MiB | 2026-09-27 18:06
+_qq_noUE4_signed.apk.idsig | 4.572 MiB | 2026-09-27 17:51
+_qq_tight_noWxa.apk.signed.idsig | 4.091 MiB | 2026-09-27 22:36
+_qq_tight_noWxa2.apk.signed.idsig | 4.084 MiB | 2026-09-27 22:39
+_qq_tight_signed.apk.idsig | 4.466 MiB | 2026-09-27 18:53
+idsig 合计 8 件 / 33.05 MiB
+== 各顶层夹·最大 3 件 ==
+-- 90-归档（28074 件）
+   90-归档\A-APK中间件-20260929\_qq_anim1_aligned.apk | 613.49 MiB | 2026-09-27 17:03
+   90-归档\A-APK中间件-20260929\_qq_anim1_built.apk | 613.47 MiB | 2026-09-27 17:03
+   90-归档\A-APK中间件-20260929\_qq_noUE4.apk | 579.23 MiB | 2026-09-27 17:51
+-- upstream-archive（39995 件）
+   upstream-archive\NapCatQQ-4.18.28\NapCat.Shell.Windows.Node.zip | 111.28 MiB | 2026-09-14 16:34
+   upstream-archive\Git-2.55.0.3\PortableGit-2.55.0.3-64-bit.7z.exe | 56.19 MiB | 2026-09-14 16:26
+   upstream-archive\SnowLuma-1.14.17\SnowLuma-v1.14.17-win-x64.zip | 36.08 MiB | 2026-09-18 15:29
+-- _qqnotif（150 件）
+   _qqnotif\dex\classes15.dex | 13.64 MiB | 2026-03-24 15:16
+   _qqnotif\dex\classes13.dex | 10.92 MiB | 2026-03-24 15:15
+   _qqnotif\dex\classes17.dex | 10.91 MiB | 2026-03-24 15:16
+-- _hostdex（36 件）
+   _hostdex\classes15.dex | 13.64 MiB | 2026-09-26 03:10
+   _hostdex\classes13.dex | 10.92 MiB | 2026-09-26 03:10
+   _hostdex\classes17.dex | 10.91 MiB | 2026-09-26 03:10
+-- QAuxiliary-build（20482 件）
+   QAuxiliary-build\libs\libunwindstack\libunwindstack\offline_files\shared_lib_in_apk_single_map_arm64\test.apk | 21.91 MiB | 2024-07-26 14:17
+   QAuxiliary-build\app\build\outputs\native-debug-symbols\debug\native-debug-symbols.zip | 17.62 MiB | 2026-09-26 16:59
+   QAuxiliary-build\app\build\outputs\apk\debug\app-debug.apk | 17.61 MiB | 2026-09-28 14:50
+-- npm（874 件）
+   npm\_cacache\content-v2\sha512\ff\04\170bd881c68195f29ddeadbbda5ecf61efb5722c3047e8675ac958e3de111c490845538375594854a69a2d084aa5231236a513308f0052c1307531f64181 | 25.18 MiB | 2026-09-29 04:43
+   npm\_cacache\content-v2\sha512\6c\f8\c84960a8d19db7391f995bba3637820d28ccecc71e24703465720cee1e413fb18f9396ddb7c0f7a01f4dff1d1ab7b778b6979a0931bb0edce03f81caaa70 | 17.63 MiB | 2026-09-29 04:41
+   npm\_cacache\content-v2\sha512\33\24\f58f79870b6f8bbb8a418bd98ac8c261b4fe94ee4ec495d63bb23fee4b980903ae604d7b7c31e7c94172c9a3977fbd96ee5a67f1ce411435cfeead5de91c | 14.51 MiB | 2026-09-29 04:43
+-- _dex27（2 件）
+   _dex27\dump.txt | 197.42 MiB | 2026-09-27 17:35
+   _dex27\classes27.dex | 11.07 MiB | 2026-08-27 13:15
+-- _dex3（2 件）
+   _dex3\dump.txt | 157.20 MiB | 2026-09-27 17:37
+   _dex3\classes3.dex | 10.09 MiB | 2026-08-27 13:12
+-- _dexprobe（5 件）
+   _dexprobe\classes13.dex | 10.92 MiB | 2026-09-27 23:44
+   _dexprobe\classes17.dex | 10.91 MiB | 2026-09-27 23:44
+   _dexprobe\classes18.dex | 10.54 MiB | 2026-09-27 23:44
+-- _scan（6 件）
+   _scan\A.jsonl | 20.08 MiB | 2026-09-28 14:40
+   _scan\C.jsonl | 18.16 MiB | 2026-09-28 14:39
+   _scan\B.jsonl | 12.12 MiB | 2026-09-28 14:40
+-- _v3_tmp（5189 件）
+   _v3_tmp\v31_zip\classes.dex | 3.50 MiB | 2026-09-27 16:32
+   _v3_tmp\verify_dis\kotlin\collections\ArraysKt___ArraysKt.smali | 3.04 MiB | 2026-09-27 16:17
+   _v3_tmp\v31_dis\kotlin\collections\ArraysKt___ArraysKt.smali | 3.04 MiB | 2026-09-27 16:32
+-- _v311（2594 件）
+   _v311\rt2.dex | 3.50 MiB | 2026-09-27 18:51
+   _v311\rt1\kotlin\collections\ArraysKt___ArraysKt.smali | 3.04 MiB | 2026-09-27 18:51
+   _v311\rt1\kotlin\collections\unsigned\UArraysKt___UArraysKt.smali | 1.36 MiB | 2026-09-27 18:51
+-- _loader_v3_smali（2588 件）
+   _loader_v3_smali\kotlin\collections\ArraysKt___ArraysKt.smali | 3.05 MiB | 2026-09-26 20:48
+   _loader_v3_smali\kotlin\collections\unsigned\UArraysKt___UArraysKt.smali | 1.37 MiB | 2026-09-26 20:48
+   _loader_v3_smali\kotlin\collections\CollectionsKt___CollectionsKt.smali | 0.53 MiB | 2026-09-26 20:48
+-- scripts（51 件）
+   scripts\画图\pipeline_pose_pe_render.py | 0.00 MiB | 2026-09-24 05:15
+   scripts\画图\bride_bunny_transparent.py | 0.00 MiB | 2026-09-22 05:12
+   scripts\画图\bride_bunny_qw.py | 0.00 MiB | 2026-09-21 19:36
+-- _termwiztest（9 件）
+   _termwiztest\Cargo.lock | 0.02 MiB | 2026-09-26 07:00
+   _termwiztest\.git\hooks\README.sample | 0.00 MiB | 2026-09-26 07:00
+   _termwiztest\.git\config | 0.00 MiB | 2026-09-26 07:00
