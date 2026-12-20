@@ -1,0 +1,19 @@
+=== ①b27 重跑 ②B站 before' 同协议 03:01:50 ===
+03:02:54  | ① ⓪加载门（Error loading embedded module / FCB） | 0 | PASS |
+03:02:54  | ② 模块加载（Loaded module io.github.qauxv） | 2 | PASS |
+03:02:54  | ③ 信标（[build-beacon]） | 2 | PASS |
+03:02:54  | ④ 状态转储（hook-dump） | 09-28 03:02:23.370 I/QAuxv   (27016): [hook-dump] total=314 errors=0 silent=0 | PASS |
+03:02:54  | 附 截断缓存（is not zip） | 0 | PASS |
+03:03:12  - 崩溃类命中（ANR/FATAL EXCEPTION/IllegalStateException）= **0** ⇒ PASS
+03:03:12  # 报告：E:\移动端软件工作区\_work\研究\data\qq-accept-b27-tight-rerun-20260928-030150.md
+03:03:25  装回滚件: Performing Incremental Install Performing Streamed Install Success
+03:03:55  before' 轮 1 完成
+03:04:19  before' 轮 2 完成
+03:04:31  装回小样: Performing Incremental Install Performing Streamed Install Success
+03:04:31  当前 tv 版本=versionName=8.10.0
+03:04:31    bili-01-home-r1.png  2547432
+03:04:31    bili-01-home-r2.png  2280154
+03:04:31    bili-02-home-scrolled-r1.png  2059410
+03:04:31    bili-02-home-scrolled-r2.png  2312171
+03:04:31    bili-gfxinfo-before-r1.txt  42455
+03:04:31    bili-gfxinfo-before-r2.txt  42485
